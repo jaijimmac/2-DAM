@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<productos>
+    <producto codigo="P001" categoria="RPG">
+        <titulo>Crónicas de Ébano</titulo>
+        <plataforma>PS5</plataforma>
+        <precio>59.99</precio>
+        <stock>12</stock>
+    </producto>
+    <producto codigo="P008" categoria="AVENTURA">
+        <titulo>Isla Perdida</titulo>
+        <plataforma>PC</plataforma>
+        <precio>-15.00</precio>
+        <stock>6</stock>
+    </producto>
+    <producto codigo="P002" categoria="DEPORTES">
+        <titulo>Liga Total 26</titulo>
+        <plataforma>PS5</plataforma>
+        <precio>69.99</precio>
+        <stock>3</stock>
+    </producto>
+    <producto codigo="P009" categoria="RPG">
+        <titulo>Reino Olvidado</titulo>
+        <plataforma>PS5</plataforma>
+        <precio>treinta</precio>
+        <stock>7</stock>
+    </producto>
+    <producto codigo="P003" categoria="CARRERAS">
+        <titulo>Neón Drift</titulo>
+        <plataforma>SWITCH</plataforma>
+        <precio>49.95</precio>
+        <stock>0</stock>
+    </producto>
+    <producto codigo="P010" categoria="DEPORTES">
+        <titulo>Pádel Pro</titulo>
+        <plataforma>SWITCH</plataforma>
+        <precio>24.99</precio>
+        <stock>-3</stock>
+    </producto>
+    <producto codigo="P004" categoria="RPG">
+        <titulo>Mazmorra Infinita</titulo>
+        <plataforma>PC</plataforma>
+        <precio>29.99</precio>
+        <stock>25</stock>
+    </producto>
+    <producto codigo="P011" categoria="SHOOTER">
+        <titulo>Frente Gris</titulo>
+        <plataforma>PS4</plataforma>
+        <precio>54.99</precio>
+        <stock>9</stock>
+    </producto>
+    <producto codigo="X012" categoria="RPG">
+        <titulo>Leyenda del Sur</titulo>
+        <plataforma>PC</plataforma>
+        <precio>19.99</precio>
+        <stock>15</stock>
+    </producto>
+    <producto codigo="P005" categoria="AVENTURA">
+        <titulo>Sombras de Toledo</titulo>
+        <plataforma>XBOX</plataforma>
+        <precio>39.90</precio>
+        <stock>4</stock>
+    </producto>
+    <producto codigo="P004" categoria="RPG">
+        <titulo>Mazmorra Infinita (duplicado)</titulo>
+        <plataforma>PC</plataforma>
+        <precio>29.99</precio>
+        <stock>25</stock>
+    </producto>
+    <producto codigo="P006" categoria="CARRERAS">
+        <titulo>Pixel Kart</titulo>
+        <plataforma>SWITCH</plataforma>
+        <precio>44.50</precio>
+        <stock>8</stock>
+    </producto>
+    <producto codigo="P013" categoria="ESTRATEGIA">
+        <titulo>Asedio Total</titulo>
+        <plataforma>PC</plataforma>
+        <precio>19.999</precio>
+        <stock>5</stock>
+    </producto>
+    <producto codigo="P007" categoria="ESTRATEGIA">
+        <titulo>Táctica Imperial</titulo>
+        <plataforma>PC</plataforma>
+        <precio>34.99</precio>
+        <stock>2</stock>
+    </producto>
+    <producto codigo="P014" categoria="CARRERAS">
+        <titulo>   </titulo>
+        <plataforma>XBOX</plataforma>
+        <precio>39.99</precio>
+        <stock>1</stock>
+    </producto>
+</productos>

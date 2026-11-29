@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<productos orden="precio-des" total="7">
+    <producto categoria="DEPORTES" codigo="P002">
+        <titulo>Liga Total 26</titulo>
+        <precio>69.99</precio>
+    </producto>
+    <producto categoria="RPG" codigo="P001">
+        <titulo>Crónicas de Ébano</titulo>
+        <precio>59.99</precio>
+    </producto>
+    <producto categoria="CARRERAS" codigo="P003">
+        <titulo>Neón Drift</titulo>
+        <precio>49.95</precio>
+    </producto>
+    <producto categoria="CARRERAS" codigo="P006">
+        <titulo>Pixel Kart</titulo>
+        <precio>44.50</precio>
+    </producto>
+    <producto categoria="AVENTURA" codigo="P005">
+        <titulo>Sombras de Toledo</titulo>
+        <precio>39.90</precio>
+    </producto>
+    <producto categoria="ESTRATEGIA" codigo="P007">
+        <titulo>Táctica Imperial</titulo>
+        <precio>34.99</precio>
+    </producto>
+    <producto categoria="RPG" codigo="P004">
+        <titulo>Mazmorra Infinita</titulo>
+        <precio>29.99</precio>
+    </producto>
+</productos>

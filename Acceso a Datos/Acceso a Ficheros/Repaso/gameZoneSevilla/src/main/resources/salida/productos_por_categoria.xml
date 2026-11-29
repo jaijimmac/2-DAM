@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<catalogo>
+    <categoria nombre="RPG" numProductos="2">
+        <producto codigo="P001">Crónicas de Ébano</producto>
+        <producto codigo="P004">Mazmorra Infinita</producto>
+    </categoria>
+    <categoria nombre="ESTRATEGIA" numProductos="1">
+        <producto codigo="P007">Táctica Imperial</producto>
+    </categoria>
+    <categoria nombre="AVENTURA" numProductos="1">
+        <producto codigo="P005">Sombras de Toledo</producto>
+    </categoria>
+    <categoria nombre="CARRERAS" numProductos="2">
+        <producto codigo="P003">Neón Drift</producto>
+        <producto codigo="P006">Pixel Kart</producto>
+    </categoria>
+    <categoria nombre="DEPORTES" numProductos="1">
+        <producto codigo="P002">Liga Total 26</producto>
+    </categoria>
+</catalogo>

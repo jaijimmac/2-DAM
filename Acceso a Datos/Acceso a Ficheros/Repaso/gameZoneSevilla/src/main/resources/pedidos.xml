@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<pedidos>
+    <pedido id="PED001" cliente="C01" fecha="2026-10-02" estado="ENTREGADO">
+        <linea producto="P001" cantidad="1"/>
+        <linea producto="P004" cantidad="2"/>
+    </pedido>
+    <pedido id="PED002" cliente="C02" fecha="2026-10-05" estado="ENTREGADO">
+        <linea producto="P002" cantidad="1"/>
+    </pedido>
+    <pedido id="PED010" cliente="C04" fecha="2026-13-05" estado="PENDIENTE">
+        <linea producto="P001" cantidad="1"/>
+    </pedido>
+    <pedido id="PED003" cliente="C03" fecha="2026-10-09" estado="ENVIADO">
+        <linea producto="P006" cantidad="2"/>
+        <linea producto="P003" cantidad="1"/>
+    </pedido>
+    <pedido id="PED004" cliente="C01" fecha="2026-10-15" estado="CANCELADO">
+        <linea producto="P007" cantidad="1"/>
+    </pedido>
+    <pedido id="PED011" cliente="C05" fecha="05/11/2026" estado="ENVIADO">
+        <linea producto="P002" cantidad="1"/>
+    </pedido>
+    <pedido id="PED005" cliente="C04" fecha="2026-10-20" estado="PENDIENTE">
+        <linea producto="P005" cantidad="1"/>
+        <linea producto="P099" cantidad="1"/>
+    </pedido>
+    <pedido id="PED012" cliente="C01" fecha="2026-11-14" estado="DEVUELTO">
+        <linea producto="P004" cantidad="1"/>
+    </pedido>
+    <pedido id="PED006" cliente="C05" fecha="2026-10-28" estado="ENTREGADO">
+        <linea producto="P004" cantidad="1"/>
+        <linea producto="P007" cantidad="1"/>
+    </pedido>
+    <pedido id="PED001" cliente="C02" fecha="2026-11-18" estado="ENTREGADO">
+        <linea producto="P002" cantidad="1"/>
+    </pedido>
+    <pedido id="PED013" cliente="C02" fecha="2026-11-15" estado="PENDIENTE">
+    </pedido>
+    <pedido id="PED007" cliente="C02" fecha="2026-11-03" estado="ENVIADO">
+        <linea producto="P001" cantidad="2"/>
+    </pedido>
+    <pedido id="PED014" cliente="C03" fecha="2026-11-16" estado="PENDIENTE">
+        <linea producto="P001" cantidad="0"/>
+    </pedido>
+    <pedido id="PED008" cliente="C06" fecha="2026-11-07" estado="PENDIENTE">
+        <linea producto="P006" cantidad="1"/>
+    </pedido>
+    <pedido id="PED015" cliente="C04" fecha="2026-11-17" estado="ENVIADO">
+        <linea producto="P006" cantidad="dos"/>
+    </pedido>
+    <pedido id="PED009" cliente="C03" fecha="2026-11-12" estado="ENTREGADO">
+        <linea producto="P002" cantidad="1"/>
+        <linea producto="P005" cantidad="2"/>
+    </pedido>
+    <pedido id="PED016" cliente="C05" fecha="2030-01-15" estado="PENDIENTE">
+        <linea producto="P004" cantidad="1"/>
+    </pedido>
+    <pedido id="PED017" cliente="C01" fecha="2026-11-20" estado="ENTREGADO">
+        <linea producto="P008" cantidad="1"/>
+        <linea producto="P006" cantidad="1"/>
+    </pedido>
+</pedidos>

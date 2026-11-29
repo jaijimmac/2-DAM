@@ -1,0 +1,62 @@
+2026-11-28 15:51:10.121 [main] ERROR Utiles.ClienteUtilesXML - El cliente nº 1 (id=C01) descartado: For input string: "C01"
+2026-11-28 15:51:10.123 [main] ERROR Utiles.ClienteUtilesXML - El cliente nº 2 (id=C06) descartado: CLIENTE C06 - email: Formato de email no válido
+2026-11-28 15:51:10.123 [main] ERROR Utiles.ClienteUtilesXML - El cliente nº 3 (id=C02) descartado: For input string: "C02"
+2026-11-28 15:51:10.123 [main] ERROR Utiles.ClienteUtilesXML - El cliente nº 4 (id=C07) descartado: CLIENTE C07 - nombre: Campo obligatorio ausente
+2026-11-28 15:51:10.123 [main] ERROR Utiles.ClienteUtilesXML - El cliente nº 5 (id=C03) descartado: For input string: "C03"
+2026-11-28 15:51:10.123 [main] ERROR Utiles.ClienteUtilesXML - El cliente nº 6 (id=C8) descartado: CLIENTE C8 - id: Formato de id no válido (Cnn)
+2026-11-28 15:51:10.123 [main] ERROR Utiles.ClienteUtilesXML - El cliente nº 7 (id=C04) descartado: For input string: "C04"
+2026-11-28 15:51:10.123 [main] ERROR Utiles.ClienteUtilesXML - El cliente nº 8 (id=C02) descartado: For input string: "C02"
+2026-11-28 15:51:10.123 [main] ERROR Utiles.ClienteUtilesXML - El cliente nº 9 (id=C05) descartado: For input string: "C05"
+2026-11-28 15:51:10.123 [main] ERROR Utiles.ClienteUtilesXML - El cliente nº 10 (id=C09) descartado: CLIENTE C09 - ciudad: Campo obligatorio ausente
+2026-11-28 15:51:10.123 [main] INFO  Utiles.ClienteUtilesXML - Clientes cargados: 0. Clientes descartados: 10
+2026-11-28 15:54:05.341 [main] ERROR Utiles.ClienteUtilesXML - El cliente nº 2 (id=C06) descartado: CLIENTE C06 - email: Formato de email no válido
+2026-11-28 15:54:05.342 [main] ERROR Utiles.ClienteUtilesXML - El cliente nº 4 (id=C07) descartado: CLIENTE C07 - nombre: Campo obligatorio ausente
+2026-11-28 15:54:05.342 [main] ERROR Utiles.ClienteUtilesXML - El cliente nº 6 (id=C8) descartado: CLIENTE C8 - id: Formato de id no válido (Cnn)
+2026-11-28 15:54:05.342 [main] ERROR Utiles.ClienteUtilesXML - El cliente nº 8 (id=C02) descartado: el id C02 está repetido.
+2026-11-28 15:54:05.343 [main] ERROR Utiles.ClienteUtilesXML - El cliente nº 10 (id=C09) descartado: CLIENTE C09 - ciudad: Campo obligatorio ausente
+2026-11-28 15:54:05.343 [main] INFO  Utiles.ClienteUtilesXML - Clientes cargados: 5. Clientes descartados: 5
+2026-11-28 16:26:46.081 [main] ERROR Utiles.ClienteUtilesXML - El cliente nº 2 (id=C06) descartado: CLIENTE C06 - email: Formato de email no válido
+2026-11-28 16:26:46.082 [main] ERROR Utiles.ClienteUtilesXML - El cliente nº 4 (id=C07) descartado: CLIENTE C07 - nombre: Campo obligatorio ausente
+2026-11-28 16:26:46.082 [main] ERROR Utiles.ClienteUtilesXML - El cliente nº 6 (id=C8) descartado: CLIENTE C8 - id: Formato de id no válido (Cnn)
+2026-11-28 16:26:46.082 [main] ERROR Utiles.ClienteUtilesXML - El cliente nº 8 (id=C02) descartado: el id C02 está repetido.
+2026-11-28 16:26:46.082 [main] ERROR Utiles.ClienteUtilesXML - El cliente nº 10 (id=C09) descartado: CLIENTE C09 - ciudad: Campo obligatorio ausente
+2026-11-28 16:26:46.083 [main] INFO  Utiles.ClienteUtilesXML - Clientes cargados: 5. Clientes descartados: 5
+2026-11-28 16:26:46.087 [main] ERROR Utiles.ProductoUtilesXML - El producto nº 2 (codigo=) descartado: PRODUCTO P008 - precio: El precio debe ser mayor que 0
+2026-11-28 16:26:46.087 [main] ERROR Utiles.ProductoUtilesXML - El producto nº 4 (codigo=) descartado: PRODUCTO P009 - precio: Valor numérico no válido
+2026-11-28 16:26:46.087 [main] ERROR Utiles.ProductoUtilesXML - El producto nº 6 (codigo=) descartado: PRODUCTO P010 - stock: El stock no puede ser negativo
+2026-11-28 16:26:46.087 [main] ERROR Utiles.ProductoUtilesXML - El producto nº 8 (codigo=) descartado: PRODUCTO P011 - categoria: Categoría no permitida
+2026-11-28 16:26:46.087 [main] ERROR Utiles.ProductoUtilesXML - El producto nº 9 (codigo=) descartado: PRODUCTO X012 - codigo: Formato de código no válido (Pnnn)
+2026-11-28 16:26:46.088 [main] ERROR Utiles.ProductoUtilesXML - El producto nº 11 (codigo=) descartado: el id P004 está repetido.
+2026-11-28 16:26:46.088 [main] ERROR Utiles.ProductoUtilesXML - El producto nº 13 (codigo=) descartado: PRODUCTO P013 - precio: El precio admite como máximo 2 decimales
+2026-11-28 16:26:46.088 [main] ERROR Utiles.ProductoUtilesXML - El producto nº 15 (codigo=) descartado: PRODUCTO P014 - titulo: Campo obligatorio ausente
+2026-11-28 16:26:46.088 [main] INFO  Utiles.ProductoUtilesXML - Clientes cargados: 7. Clientes descartados: 8
+2026-11-28 16:27:25.401 [main] ERROR Utiles.ClienteUtilesXML - El cliente nº 2 (id=C06) descartado: CLIENTE C06 - email: Formato de email no válido
+2026-11-28 16:27:25.402 [main] ERROR Utiles.ClienteUtilesXML - El cliente nº 4 (id=C07) descartado: CLIENTE C07 - nombre: Campo obligatorio ausente
+2026-11-28 16:27:25.402 [main] ERROR Utiles.ClienteUtilesXML - El cliente nº 6 (id=C8) descartado: CLIENTE C8 - id: Formato de id no válido (Cnn)
+2026-11-28 16:27:25.403 [main] ERROR Utiles.ClienteUtilesXML - El cliente nº 8 (id=C02) descartado: el id C02 está repetido.
+2026-11-28 16:27:25.403 [main] ERROR Utiles.ClienteUtilesXML - El cliente nº 10 (id=C09) descartado: CLIENTE C09 - ciudad: Campo obligatorio ausente
+2026-11-28 16:27:25.403 [main] INFO  Utiles.ClienteUtilesXML - Clientes cargados: 5. Clientes descartados: 5
+2026-11-28 16:27:25.408 [main] ERROR Utiles.ProductoUtilesXML - El producto nº 2 (codigo=) descartado: PRODUCTO P008 - precio: El precio debe ser mayor que 0
+2026-11-28 16:27:25.408 [main] ERROR Utiles.ProductoUtilesXML - El producto nº 4 (codigo=) descartado: PRODUCTO P009 - precio: Valor numérico no válido
+2026-11-28 16:27:25.408 [main] ERROR Utiles.ProductoUtilesXML - El producto nº 6 (codigo=) descartado: PRODUCTO P010 - stock: El stock no puede ser negativo
+2026-11-28 16:27:25.408 [main] ERROR Utiles.ProductoUtilesXML - El producto nº 8 (codigo=) descartado: PRODUCTO P011 - categoria: Categoría no permitida
+2026-11-28 16:27:25.408 [main] ERROR Utiles.ProductoUtilesXML - El producto nº 9 (codigo=) descartado: PRODUCTO X012 - codigo: Formato de código no válido (Pnnn)
+2026-11-28 16:27:25.408 [main] ERROR Utiles.ProductoUtilesXML - El producto nº 11 (codigo=) descartado: el id P004 está repetido.
+2026-11-28 16:27:25.409 [main] ERROR Utiles.ProductoUtilesXML - El producto nº 13 (codigo=) descartado: PRODUCTO P013 - precio: El precio admite como máximo 2 decimales
+2026-11-28 16:27:25.409 [main] ERROR Utiles.ProductoUtilesXML - El producto nº 15 (codigo=) descartado: PRODUCTO P014 - titulo: Campo obligatorio ausente
+2026-11-28 16:27:25.409 [main] INFO  Utiles.ProductoUtilesXML - Productos cargados: 7. Productos descartados: 8
+2026-11-28 16:28:36.581 [main] ERROR Utiles.ClienteUtilesXML - CLIENTE C06 - email: Formato de email no válido
+2026-11-28 16:28:36.583 [main] ERROR Utiles.ClienteUtilesXML - CLIENTE C07 - nombre: Campo obligatorio ausente
+2026-11-28 16:28:36.583 [main] ERROR Utiles.ClienteUtilesXML - CLIENTE C8 - id: Formato de id no válido (Cnn)
+2026-11-28 16:28:36.583 [main] ERROR Utiles.ClienteUtilesXML - el id C02 está repetido.
+2026-11-28 16:28:36.583 [main] ERROR Utiles.ClienteUtilesXML - CLIENTE C09 - ciudad: Campo obligatorio ausente
+2026-11-28 16:28:36.583 [main] INFO  Utiles.ClienteUtilesXML - Clientes cargados: 5. Clientes descartados: 5
+2026-11-28 16:28:36.587 [main] ERROR Utiles.ProductoUtilesXML - PRODUCTO P008 - precio: El precio debe ser mayor que 0
+2026-11-28 16:28:36.588 [main] ERROR Utiles.ProductoUtilesXML - PRODUCTO P009 - precio: Valor numérico no válido
+2026-11-28 16:28:36.588 [main] ERROR Utiles.ProductoUtilesXML - PRODUCTO P010 - stock: El stock no puede ser negativo
+2026-11-28 16:28:36.588 [main] ERROR Utiles.ProductoUtilesXML - PRODUCTO P011 - categoria: Categoría no permitida
+2026-11-28 16:28:36.588 [main] ERROR Utiles.ProductoUtilesXML - PRODUCTO X012 - codigo: Formato de código no válido (Pnnn)
+2026-11-28 16:28:36.588 [main] ERROR Utiles.ProductoUtilesXML - el id P004 está repetido.
+2026-11-28 16:28:36.589 [main] ERROR Utiles.ProductoUtilesXML - PRODUCTO P013 - precio: El precio admite como máximo 2 decimales
+2026-11-28 16:28:36.589 [main] ERROR Utiles.ProductoUtilesXML - PRODUCTO P014 - titulo: Campo obligatorio ausente
+2026-11-28 16:28:36.589 [main] INFO  Utiles.ProductoUtilesXML - Productos cargados: 7. Productos descartados: 8

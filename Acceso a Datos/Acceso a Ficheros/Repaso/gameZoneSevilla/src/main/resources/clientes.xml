@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<clientes>
+    <cliente id="C01" vip="true">
+        <nombre>Lucía Martín</nombre>
+        <email>lucia.martin@correo.es</email>
+        <ciudad>Sevilla</ciudad>
+    </cliente>
+    <cliente id="C06" vip="false">
+        <nombre>Pablo Núñez</nombre>
+        <email>pablo.nunezcorreo.es</email>
+        <ciudad>Málaga</ciudad>
+    </cliente>
+    <cliente id="C02" vip="false">
+        <nombre>Andrés Pérez</nombre>
+        <email>andres.perez@correo.es</email>
+        <ciudad>Madrid</ciudad>
+    </cliente>
+    <cliente id="C07" vip="si">
+        <nombre></nombre>
+        <email>sin.nombre@correo.es</email>
+        <ciudad>Granada</ciudad>
+    </cliente>
+    <cliente id="C03" vip="true">
+        <nombre>Marta Ruiz</nombre>
+        <email>marta.ruiz@correo.es</email>
+        <ciudad>Valencia</ciudad>
+    </cliente>
+    <cliente id="C8" vip="false">
+        <nombre>Rosa Blanco</nombre>
+        <email>rosa.blanco@correo.es</email>
+        <ciudad>Cádiz</ciudad>
+    </cliente>
+    <cliente id="C04" vip="false">
+        <nombre>Javier Gómez</nombre>
+        <email>javier.gomez@correo.es</email>
+        <ciudad>Sevilla</ciudad>
+    </cliente>
+    <cliente id="C02" vip="true">
+        <nombre>Andrés Pérez Duplicado</nombre>
+        <email>andres.dup@correo.es</email>
+        <ciudad>Madrid</ciudad>
+    </cliente>
+    <cliente id="C05" vip="false">
+        <nombre>Elena Torres</nombre>
+        <email>elena.torres@correo.es</email>
+        <ciudad>Bilbao</ciudad>
+    </cliente>
+    <cliente id="C09" vip="false">
+        <nombre>Sergio Vidal</nombre>
+        <email>sergio.vidal@correo.es</email>
+    </cliente>
+</clientes>

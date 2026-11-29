@@ -1,0 +1,755 @@
+2026-11-29 12:54:33.954 [main] ERROR Utiles.ClienteUtilesXML - CLIENTE C06 - email: Formato de email no válido
+2026-11-29 12:54:33.955 [main] ERROR Utiles.ClienteUtilesXML - CLIENTE C07 - nombre: Campo obligatorio ausente
+2026-11-29 12:54:33.955 [main] ERROR Utiles.ClienteUtilesXML - CLIENTE C8 - id: Formato de id no válido (Cnn)
+2026-11-29 12:54:33.955 [main] ERROR Utiles.ClienteUtilesXML - el id C02 está repetido.
+2026-11-29 12:54:33.955 [main] ERROR Utiles.ClienteUtilesXML - CLIENTE C09 - ciudad: Campo obligatorio ausente
+2026-11-29 12:54:33.956 [main] INFO  Utiles.ClienteUtilesXML - Clientes cargados: 5. Clientes descartados: 5
+2026-11-29 12:54:33.961 [main] ERROR Utiles.ProductoUtilesXML - PRODUCTO P008 - precio: El precio debe ser mayor que 0
+2026-11-29 12:54:33.961 [main] ERROR Utiles.ProductoUtilesXML - PRODUCTO P009 - precio: Valor numérico no válido
+2026-11-29 12:54:33.961 [main] ERROR Utiles.ProductoUtilesXML - PRODUCTO P010 - stock: El stock no puede ser negativo
+2026-11-29 12:54:33.961 [main] ERROR Utiles.ProductoUtilesXML - PRODUCTO P011 - categoria: Categoría no permitida
+2026-11-29 12:54:33.961 [main] ERROR Utiles.ProductoUtilesXML - PRODUCTO X012 - codigo: Formato de código no válido (Pnnn)
+2026-11-29 12:54:33.961 [main] ERROR Utiles.ProductoUtilesXML - el id P004 está repetido.
+2026-11-29 12:54:33.962 [main] ERROR Utiles.ProductoUtilesXML - PRODUCTO P013 - precio: El precio admite como máximo 2 decimales
+2026-11-29 12:54:33.962 [main] ERROR Utiles.ProductoUtilesXML - PRODUCTO P014 - titulo: Campo obligatorio ausente
+2026-11-29 12:54:33.962 [main] INFO  Utiles.ProductoUtilesXML - Productos cargados: 7. Productos descartados: 8
+2026-11-29 13:25:25.441 [main] ERROR Utiles.ClienteUtilesXML - CLIENTE C06 - email: Formato de email no válido
+2026-11-29 13:25:25.442 [main] ERROR Utiles.ClienteUtilesXML - CLIENTE C07 - nombre: Campo obligatorio ausente
+2026-11-29 13:25:25.442 [main] ERROR Utiles.ClienteUtilesXML - CLIENTE C8 - id: Formato de id no válido (Cnn)
+2026-11-29 13:25:25.442 [main] ERROR Utiles.ClienteUtilesXML - el id C02 está repetido.
+2026-11-29 13:25:25.443 [main] ERROR Utiles.ClienteUtilesXML - CLIENTE C09 - ciudad: Campo obligatorio ausente
+2026-11-29 13:25:25.443 [main] INFO  Utiles.ClienteUtilesXML - Clientes cargados: 5. Clientes descartados: 5
+2026-11-29 13:25:25.446 [main] ERROR Utiles.ProductoUtilesXML - PRODUCTO P008 - precio: El precio debe ser mayor que 0
+2026-11-29 13:25:25.448 [main] ERROR Utiles.ProductoUtilesXML - PRODUCTO P009 - precio: Valor numérico no válido
+2026-11-29 13:25:25.448 [main] ERROR Utiles.ProductoUtilesXML - PRODUCTO P010 - stock: El stock no puede ser negativo
+2026-11-29 13:25:25.448 [main] ERROR Utiles.ProductoUtilesXML - PRODUCTO P011 - categoria: Categoría no permitida
+2026-11-29 13:25:25.448 [main] ERROR Utiles.ProductoUtilesXML - PRODUCTO X012 - codigo: Formato de código no válido (Pnnn)
+2026-11-29 13:25:25.448 [main] ERROR Utiles.ProductoUtilesXML - el id P004 está repetido.
+2026-11-29 13:25:25.448 [main] ERROR Utiles.ProductoUtilesXML - PRODUCTO P013 - precio: El precio admite como máximo 2 decimales
+2026-11-29 13:25:25.449 [main] ERROR Utiles.ProductoUtilesXML - PRODUCTO P014 - titulo: Campo obligatorio ausente
+2026-11-29 13:25:25.449 [main] INFO  Utiles.ProductoUtilesXML - Productos cargados: 7. Productos descartados: 8
+2026-11-29 13:26:49.687 [main] ERROR Utiles.ClienteUtilesXML - CLIENTE C06 - email: Formato de email no válido
+2026-11-29 13:26:49.688 [main] ERROR Utiles.ClienteUtilesXML - CLIENTE C07 - nombre: Campo obligatorio ausente
+2026-11-29 13:26:49.688 [main] ERROR Utiles.ClienteUtilesXML - CLIENTE C8 - id: Formato de id no válido (Cnn)
+2026-11-29 13:26:49.688 [main] ERROR Utiles.ClienteUtilesXML - el id C02 está repetido.
+2026-11-29 13:26:49.688 [main] ERROR Utiles.ClienteUtilesXML - CLIENTE C09 - ciudad: Campo obligatorio ausente
+2026-11-29 13:26:49.688 [main] INFO  Utiles.ClienteUtilesXML - Clientes cargados: 5. Clientes descartados: 5
+2026-11-29 13:26:49.692 [main] ERROR Utiles.ProductoUtilesXML - PRODUCTO P008 - precio: El precio debe ser mayor que 0
+2026-11-29 13:26:49.693 [main] ERROR Utiles.ProductoUtilesXML - PRODUCTO P009 - precio: Valor numérico no válido
+2026-11-29 13:26:49.693 [main] ERROR Utiles.ProductoUtilesXML - PRODUCTO P010 - stock: El stock no puede ser negativo
+2026-11-29 13:26:49.693 [main] ERROR Utiles.ProductoUtilesXML - PRODUCTO P011 - categoria: Categoría no permitida
+2026-11-29 13:26:49.693 [main] ERROR Utiles.ProductoUtilesXML - PRODUCTO X012 - codigo: Formato de código no válido (Pnnn)
+2026-11-29 13:26:49.693 [main] ERROR Utiles.ProductoUtilesXML - el id P004 está repetido.
+2026-11-29 13:26:49.693 [main] ERROR Utiles.ProductoUtilesXML - PRODUCTO P013 - precio: El precio admite como máximo 2 decimales
+2026-11-29 13:26:49.694 [main] ERROR Utiles.ProductoUtilesXML - PRODUCTO P014 - titulo: Campo obligatorio ausente
+2026-11-29 13:26:49.694 [main] INFO  Utiles.ProductoUtilesXML - Productos cargados: 7. Productos descartados: 8
+2026-11-29 13:27:55.568 [main] ERROR Utiles.ClienteUtilesXML - CLIENTE C06 - email: Formato de email no válido
+2026-11-29 13:27:55.570 [main] ERROR Utiles.ClienteUtilesXML - CLIENTE C07 - nombre: Campo obligatorio ausente
+2026-11-29 13:27:55.570 [main] ERROR Utiles.ClienteUtilesXML - CLIENTE C8 - id: Formato de id no válido (Cnn)
+2026-11-29 13:27:55.570 [main] ERROR Utiles.ClienteUtilesXML - el id C02 está repetido.
+2026-11-29 13:27:55.570 [main] ERROR Utiles.ClienteUtilesXML - CLIENTE C09 - ciudad: Campo obligatorio ausente
+2026-11-29 13:27:55.570 [main] INFO  Utiles.ClienteUtilesXML - Clientes cargados: 5. Clientes descartados: 5
+2026-11-29 13:27:55.576 [main] ERROR Utiles.ProductoUtilesXML - PRODUCTO P008 - precio: El precio debe ser mayor que 0
+2026-11-29 13:27:55.576 [main] ERROR Utiles.ProductoUtilesXML - PRODUCTO P009 - precio: Valor numérico no válido
+2026-11-29 13:27:55.576 [main] ERROR Utiles.ProductoUtilesXML - PRODUCTO P010 - stock: El stock no puede ser negativo
+2026-11-29 13:27:55.576 [main] ERROR Utiles.ProductoUtilesXML - PRODUCTO P011 - categoria: Categoría no permitida
+2026-11-29 13:27:55.576 [main] ERROR Utiles.ProductoUtilesXML - PRODUCTO X012 - codigo: Formato de código no válido (Pnnn)
+2026-11-29 13:27:55.576 [main] ERROR Utiles.ProductoUtilesXML - el id P004 está repetido.
+2026-11-29 13:27:55.576 [main] ERROR Utiles.ProductoUtilesXML - PRODUCTO P013 - precio: El precio admite como máximo 2 decimales
+2026-11-29 13:27:55.576 [main] ERROR Utiles.ProductoUtilesXML - PRODUCTO P014 - titulo: Campo obligatorio ausente
+2026-11-29 13:27:55.577 [main] INFO  Utiles.ProductoUtilesXML - Productos cargados: 7. Productos descartados: 8
+2026-11-29 13:32:10.093 [main] ERROR Utiles.ClienteUtilesXML - CLIENTE C06 - email: Formato de email no válido
+2026-11-29 13:32:10.095 [main] ERROR Utiles.ClienteUtilesXML - CLIENTE C07 - nombre: Campo obligatorio ausente
+2026-11-29 13:32:10.095 [main] ERROR Utiles.ClienteUtilesXML - CLIENTE C8 - id: Formato de id no válido (Cnn)
+2026-11-29 13:32:10.097 [main] ERROR Utiles.ClienteUtilesXML - el id C02 está repetido.
+2026-11-29 13:32:10.097 [main] ERROR Utiles.ClienteUtilesXML - CLIENTE C09 - ciudad: Campo obligatorio ausente
+2026-11-29 13:32:10.097 [main] INFO  Utiles.ClienteUtilesXML - Clientes cargados: 5. Clientes descartados: 5
+2026-11-29 13:32:10.101 [main] ERROR Utiles.ProductoUtilesXML - PRODUCTO P008 - precio: El precio debe ser mayor que 0
+2026-11-29 13:32:10.102 [main] ERROR Utiles.ProductoUtilesXML - PRODUCTO P009 - precio: Valor numérico no válido
+2026-11-29 13:32:10.102 [main] ERROR Utiles.ProductoUtilesXML - PRODUCTO P010 - stock: El stock no puede ser negativo
+2026-11-29 13:32:10.102 [main] ERROR Utiles.ProductoUtilesXML - PRODUCTO P011 - categoria: Categoría no permitida
+2026-11-29 13:32:10.102 [main] ERROR Utiles.ProductoUtilesXML - PRODUCTO X012 - codigo: Formato de código no válido (Pnnn)
+2026-11-29 13:32:10.102 [main] ERROR Utiles.ProductoUtilesXML - el id P004 está repetido.
+2026-11-29 13:32:10.102 [main] ERROR Utiles.ProductoUtilesXML - PRODUCTO P013 - precio: El precio admite como máximo 2 decimales
+2026-11-29 13:32:10.103 [main] ERROR Utiles.ProductoUtilesXML - PRODUCTO P014 - titulo: Campo obligatorio ausente
+2026-11-29 13:32:10.103 [main] INFO  Utiles.ProductoUtilesXML - Productos cargados: 7. Productos descartados: 8
+2026-11-29 13:32:10.116 [main] ERROR Utiles.PedidoUtilesXML - PEDIDO PED001 - fecha: Fecha no válida (yyyy-MM-dd)
+2026-11-29 13:32:10.117 [main] ERROR Utiles.PedidoUtilesXML - PEDIDO PED001 - fecha: Fecha no válida (yyyy-MM-dd)
+2026-11-29 13:32:10.117 [main] ERROR Utiles.PedidoUtilesXML - PEDIDO PED001 - fecha: Fecha no válida (yyyy-MM-dd)
+2026-11-29 13:32:10.117 [main] ERROR Utiles.PedidoUtilesXML - PEDIDO PED001 - fecha: Fecha no válida (yyyy-MM-dd)
+2026-11-29 13:32:10.117 [main] ERROR Utiles.PedidoUtilesXML - PEDIDO PED001 - fecha: Fecha no válida (yyyy-MM-dd)
+2026-11-29 13:32:10.117 [main] ERROR Utiles.PedidoUtilesXML - PEDIDO PED001 - fecha: Fecha no válida (yyyy-MM-dd)
+2026-11-29 13:32:10.117 [main] ERROR Utiles.PedidoUtilesXML - PEDIDO PED001 - fecha: Fecha no válida (yyyy-MM-dd)
+2026-11-29 13:32:10.117 [main] ERROR Utiles.PedidoUtilesXML - PEDIDO PED001 - fecha: Fecha no válida (yyyy-MM-dd)
+2026-11-29 13:32:10.117 [main] ERROR Utiles.PedidoUtilesXML - PEDIDO PED001 - fecha: Fecha no válida (yyyy-MM-dd)
+2026-11-29 13:32:10.117 [main] ERROR Utiles.PedidoUtilesXML - PEDIDO PED001 - fecha: Fecha no válida (yyyy-MM-dd)
+2026-11-29 13:32:10.117 [main] ERROR Utiles.PedidoUtilesXML - PEDIDO PED001 - fecha: Fecha no válida (yyyy-MM-dd)
+2026-11-29 13:32:10.118 [main] ERROR Utiles.PedidoUtilesXML - PEDIDO PED001 - fecha: Fecha no válida (yyyy-MM-dd)
+2026-11-29 13:32:10.118 [main] ERROR Utiles.PedidoUtilesXML - PEDIDO PED001 - fecha: Fecha no válida (yyyy-MM-dd)
+2026-11-29 13:32:10.118 [main] ERROR Utiles.PedidoUtilesXML - PEDIDO PED001 - fecha: Fecha no válida (yyyy-MM-dd)
+2026-11-29 13:32:10.118 [main] ERROR Utiles.PedidoUtilesXML - PEDIDO PED001 - fecha: Fecha no válida (yyyy-MM-dd)
+2026-11-29 13:32:10.118 [main] ERROR Utiles.PedidoUtilesXML - PEDIDO PED001 - fecha: Fecha no válida (yyyy-MM-dd)
+2026-11-29 13:32:10.118 [main] ERROR Utiles.PedidoUtilesXML - PEDIDO PED001 - fecha: Fecha no válida (yyyy-MM-dd)
+2026-11-29 13:32:10.118 [main] ERROR Utiles.PedidoUtilesXML - PEDIDO PED001 - fecha: Fecha no válida (yyyy-MM-dd)
+2026-11-29 13:32:10.118 [main] INFO  Utiles.PedidoUtilesXML - Pedidos cargados: 0. Pedidos descartados: 18
+2026-11-29 13:32:13.409 [main] ERROR Utiles.ClienteUtilesXML - CLIENTE C06 - email: Formato de email no válido
+2026-11-29 13:32:13.410 [main] ERROR Utiles.ClienteUtilesXML - CLIENTE C07 - nombre: Campo obligatorio ausente
+2026-11-29 13:32:13.410 [main] ERROR Utiles.ClienteUtilesXML - CLIENTE C8 - id: Formato de id no válido (Cnn)
+2026-11-29 13:32:13.410 [main] ERROR Utiles.ClienteUtilesXML - el id C02 está repetido.
+2026-11-29 13:32:13.410 [main] ERROR Utiles.ClienteUtilesXML - CLIENTE C09 - ciudad: Campo obligatorio ausente
+2026-11-29 13:32:13.410 [main] INFO  Utiles.ClienteUtilesXML - Clientes cargados: 5. Clientes descartados: 5
+2026-11-29 13:32:13.414 [main] ERROR Utiles.ProductoUtilesXML - PRODUCTO P008 - precio: El precio debe ser mayor que 0
+2026-11-29 13:32:13.415 [main] ERROR Utiles.ProductoUtilesXML - PRODUCTO P009 - precio: Valor numérico no válido
+2026-11-29 13:32:13.416 [main] ERROR Utiles.ProductoUtilesXML - PRODUCTO P010 - stock: El stock no puede ser negativo
+2026-11-29 13:32:13.416 [main] ERROR Utiles.ProductoUtilesXML - PRODUCTO P011 - categoria: Categoría no permitida
+2026-11-29 13:32:13.416 [main] ERROR Utiles.ProductoUtilesXML - PRODUCTO X012 - codigo: Formato de código no válido (Pnnn)
+2026-11-29 13:32:13.416 [main] ERROR Utiles.ProductoUtilesXML - el id P004 está repetido.
+2026-11-29 13:32:13.416 [main] ERROR Utiles.ProductoUtilesXML - PRODUCTO P013 - precio: El precio admite como máximo 2 decimales
+2026-11-29 13:32:13.416 [main] ERROR Utiles.ProductoUtilesXML - PRODUCTO P014 - titulo: Campo obligatorio ausente
+2026-11-29 13:32:13.416 [main] INFO  Utiles.ProductoUtilesXML - Productos cargados: 7. Productos descartados: 8
+2026-11-29 13:32:13.421 [main] ERROR Utiles.PedidoUtilesXML - PEDIDO PED001 - fecha: Fecha no válida (yyyy-MM-dd)
+2026-11-29 13:32:13.421 [main] ERROR Utiles.PedidoUtilesXML - PEDIDO PED001 - fecha: Fecha no válida (yyyy-MM-dd)
+2026-11-29 13:32:13.421 [main] ERROR Utiles.PedidoUtilesXML - PEDIDO PED001 - fecha: Fecha no válida (yyyy-MM-dd)
+2026-11-29 13:32:13.421 [main] ERROR Utiles.PedidoUtilesXML - PEDIDO PED001 - fecha: Fecha no válida (yyyy-MM-dd)
+2026-11-29 13:32:13.421 [main] ERROR Utiles.PedidoUtilesXML - PEDIDO PED001 - fecha: Fecha no válida (yyyy-MM-dd)
+2026-11-29 13:32:13.421 [main] ERROR Utiles.PedidoUtilesXML - PEDIDO PED001 - fecha: Fecha no válida (yyyy-MM-dd)
+2026-11-29 13:32:13.422 [main] ERROR Utiles.PedidoUtilesXML - PEDIDO PED001 - fecha: Fecha no válida (yyyy-MM-dd)
+2026-11-29 13:32:13.422 [main] ERROR Utiles.PedidoUtilesXML - PEDIDO PED001 - fecha: Fecha no válida (yyyy-MM-dd)
+2026-11-29 13:32:13.422 [main] ERROR Utiles.PedidoUtilesXML - PEDIDO PED001 - fecha: Fecha no válida (yyyy-MM-dd)
+2026-11-29 13:32:13.422 [main] ERROR Utiles.PedidoUtilesXML - PEDIDO PED001 - fecha: Fecha no válida (yyyy-MM-dd)
+2026-11-29 13:32:13.422 [main] ERROR Utiles.PedidoUtilesXML - PEDIDO PED001 - fecha: Fecha no válida (yyyy-MM-dd)
+2026-11-29 13:32:13.422 [main] ERROR Utiles.PedidoUtilesXML - PEDIDO PED001 - fecha: Fecha no válida (yyyy-MM-dd)
+2026-11-29 13:32:13.422 [main] ERROR Utiles.PedidoUtilesXML - PEDIDO PED001 - fecha: Fecha no válida (yyyy-MM-dd)
+2026-11-29 13:32:13.422 [main] ERROR Utiles.PedidoUtilesXML - PEDIDO PED001 - fecha: Fecha no válida (yyyy-MM-dd)
+2026-11-29 13:32:13.422 [main] ERROR Utiles.PedidoUtilesXML - PEDIDO PED001 - fecha: Fecha no válida (yyyy-MM-dd)
+2026-11-29 13:32:13.422 [main] ERROR Utiles.PedidoUtilesXML - PEDIDO PED001 - fecha: Fecha no válida (yyyy-MM-dd)
+2026-11-29 13:32:13.423 [main] ERROR Utiles.PedidoUtilesXML - PEDIDO PED001 - fecha: Fecha no válida (yyyy-MM-dd)
+2026-11-29 13:32:13.423 [main] ERROR Utiles.PedidoUtilesXML - PEDIDO PED001 - fecha: Fecha no válida (yyyy-MM-dd)
+2026-11-29 13:32:13.423 [main] INFO  Utiles.PedidoUtilesXML - Pedidos cargados: 0. Pedidos descartados: 18
+2026-11-29 13:33:52.919 [main] ERROR Utiles.ClienteUtilesXML - CLIENTE C06 - email: Formato de email no válido
+2026-11-29 13:33:52.920 [main] ERROR Utiles.ClienteUtilesXML - CLIENTE C07 - nombre: Campo obligatorio ausente
+2026-11-29 13:33:52.920 [main] ERROR Utiles.ClienteUtilesXML - CLIENTE C8 - id: Formato de id no válido (Cnn)
+2026-11-29 13:33:52.921 [main] ERROR Utiles.ClienteUtilesXML - el id C02 está repetido.
+2026-11-29 13:33:52.921 [main] ERROR Utiles.ClienteUtilesXML - CLIENTE C09 - ciudad: Campo obligatorio ausente
+2026-11-29 13:33:52.921 [main] INFO  Utiles.ClienteUtilesXML - Clientes cargados: 5. Clientes descartados: 5
+2026-11-29 13:33:52.926 [main] ERROR Utiles.ProductoUtilesXML - PRODUCTO P008 - precio: El precio debe ser mayor que 0
+2026-11-29 13:33:52.926 [main] ERROR Utiles.ProductoUtilesXML - PRODUCTO P009 - precio: Valor numérico no válido
+2026-11-29 13:33:52.926 [main] ERROR Utiles.ProductoUtilesXML - PRODUCTO P010 - stock: El stock no puede ser negativo
+2026-11-29 13:33:52.926 [main] ERROR Utiles.ProductoUtilesXML - PRODUCTO P011 - categoria: Categoría no permitida
+2026-11-29 13:33:52.926 [main] ERROR Utiles.ProductoUtilesXML - PRODUCTO X012 - codigo: Formato de código no válido (Pnnn)
+2026-11-29 13:33:52.926 [main] ERROR Utiles.ProductoUtilesXML - el id P004 está repetido.
+2026-11-29 13:33:52.926 [main] ERROR Utiles.ProductoUtilesXML - PRODUCTO P013 - precio: El precio admite como máximo 2 decimales
+2026-11-29 13:33:52.926 [main] ERROR Utiles.ProductoUtilesXML - PRODUCTO P014 - titulo: Campo obligatorio ausente
+2026-11-29 13:33:52.927 [main] INFO  Utiles.ProductoUtilesXML - Productos cargados: 7. Productos descartados: 8
+2026-11-29 13:33:52.932 [main] ERROR Utiles.PedidoUtilesXML - el id PED001 está repetido.
+2026-11-29 13:33:52.932 [main] ERROR Utiles.PedidoUtilesXML - el id PED001 está repetido.
+2026-11-29 13:33:52.932 [main] ERROR Utiles.PedidoUtilesXML - el id PED001 está repetido.
+2026-11-29 13:33:52.932 [main] ERROR Utiles.PedidoUtilesXML - el id PED001 está repetido.
+2026-11-29 13:33:52.932 [main] ERROR Utiles.PedidoUtilesXML - el id PED001 está repetido.
+2026-11-29 13:33:52.932 [main] ERROR Utiles.PedidoUtilesXML - el id PED001 está repetido.
+2026-11-29 13:33:52.932 [main] ERROR Utiles.PedidoUtilesXML - el id PED001 está repetido.
+2026-11-29 13:33:52.932 [main] ERROR Utiles.PedidoUtilesXML - el id PED001 está repetido.
+2026-11-29 13:33:52.933 [main] ERROR Utiles.PedidoUtilesXML - el id PED001 está repetido.
+2026-11-29 13:33:52.933 [main] ERROR Utiles.PedidoUtilesXML - el id PED001 está repetido.
+2026-11-29 13:33:52.933 [main] ERROR Utiles.PedidoUtilesXML - el id PED001 está repetido.
+2026-11-29 13:33:52.933 [main] ERROR Utiles.PedidoUtilesXML - el id PED001 está repetido.
+2026-11-29 13:33:52.933 [main] ERROR Utiles.PedidoUtilesXML - el id PED001 está repetido.
+2026-11-29 13:33:52.933 [main] ERROR Utiles.PedidoUtilesXML - el id PED001 está repetido.
+2026-11-29 13:33:52.933 [main] ERROR Utiles.PedidoUtilesXML - el id PED001 está repetido.
+2026-11-29 13:33:52.933 [main] ERROR Utiles.PedidoUtilesXML - el id PED001 está repetido.
+2026-11-29 13:33:52.933 [main] ERROR Utiles.PedidoUtilesXML - el id PED001 está repetido.
+2026-11-29 13:33:52.934 [main] INFO  Utiles.PedidoUtilesXML - Pedidos cargados: 1. Pedidos descartados: 17
+2026-11-29 13:36:15.187 [main] ERROR Utiles.ClienteUtilesXML - CLIENTE C06 - email: Formato de email no válido
+2026-11-29 13:36:15.189 [main] ERROR Utiles.ClienteUtilesXML - CLIENTE C07 - nombre: Campo obligatorio ausente
+2026-11-29 13:36:15.189 [main] ERROR Utiles.ClienteUtilesXML - CLIENTE C8 - id: Formato de id no válido (Cnn)
+2026-11-29 13:36:15.189 [main] ERROR Utiles.ClienteUtilesXML - el id C02 está repetido.
+2026-11-29 13:36:15.189 [main] ERROR Utiles.ClienteUtilesXML - CLIENTE C09 - ciudad: Campo obligatorio ausente
+2026-11-29 13:36:15.189 [main] INFO  Utiles.ClienteUtilesXML - Clientes cargados: 5. Clientes descartados: 5
+2026-11-29 13:36:15.194 [main] ERROR Utiles.ProductoUtilesXML - PRODUCTO P008 - precio: El precio debe ser mayor que 0
+2026-11-29 13:36:15.194 [main] ERROR Utiles.ProductoUtilesXML - PRODUCTO P009 - precio: Valor numérico no válido
+2026-11-29 13:36:15.194 [main] ERROR Utiles.ProductoUtilesXML - PRODUCTO P010 - stock: El stock no puede ser negativo
+2026-11-29 13:36:15.194 [main] ERROR Utiles.ProductoUtilesXML - PRODUCTO P011 - categoria: Categoría no permitida
+2026-11-29 13:36:15.195 [main] ERROR Utiles.ProductoUtilesXML - PRODUCTO X012 - codigo: Formato de código no válido (Pnnn)
+2026-11-29 13:36:15.195 [main] ERROR Utiles.ProductoUtilesXML - el id P004 está repetido.
+2026-11-29 13:36:15.195 [main] ERROR Utiles.ProductoUtilesXML - PRODUCTO P013 - precio: El precio admite como máximo 2 decimales
+2026-11-29 13:36:15.195 [main] ERROR Utiles.ProductoUtilesXML - PRODUCTO P014 - titulo: Campo obligatorio ausente
+2026-11-29 13:36:15.195 [main] INFO  Utiles.ProductoUtilesXML - Productos cargados: 7. Productos descartados: 8
+2026-11-29 13:36:15.200 [main] ERROR Utiles.PedidoUtilesXML - El id PED001 está repetido.
+2026-11-29 13:36:15.201 [main] ERROR Utiles.PedidoUtilesXML - El id PED001 está repetido.
+2026-11-29 13:36:15.201 [main] ERROR Utiles.PedidoUtilesXML - El id PED001 está repetido.
+2026-11-29 13:36:15.201 [main] ERROR Utiles.PedidoUtilesXML - El id PED001 está repetido.
+2026-11-29 13:36:15.201 [main] ERROR Utiles.PedidoUtilesXML - El id PED001 está repetido.
+2026-11-29 13:36:15.201 [main] ERROR Utiles.PedidoUtilesXML - El id PED001 está repetido.
+2026-11-29 13:36:15.201 [main] ERROR Utiles.PedidoUtilesXML - El id PED001 está repetido.
+2026-11-29 13:36:15.201 [main] ERROR Utiles.PedidoUtilesXML - El id PED001 está repetido.
+2026-11-29 13:36:15.201 [main] ERROR Utiles.PedidoUtilesXML - El id PED001 está repetido.
+2026-11-29 13:36:15.201 [main] ERROR Utiles.PedidoUtilesXML - El id PED001 está repetido.
+2026-11-29 13:36:15.201 [main] ERROR Utiles.PedidoUtilesXML - El id PED001 está repetido.
+2026-11-29 13:36:15.201 [main] ERROR Utiles.PedidoUtilesXML - El id PED001 está repetido.
+2026-11-29 13:36:15.202 [main] ERROR Utiles.PedidoUtilesXML - El id PED001 está repetido.
+2026-11-29 13:36:15.202 [main] ERROR Utiles.PedidoUtilesXML - El id PED001 está repetido.
+2026-11-29 13:36:15.202 [main] ERROR Utiles.PedidoUtilesXML - El id PED001 está repetido.
+2026-11-29 13:36:15.202 [main] ERROR Utiles.PedidoUtilesXML - El id PED001 está repetido.
+2026-11-29 13:36:15.202 [main] ERROR Utiles.PedidoUtilesXML - El id PED001 está repetido.
+2026-11-29 13:36:15.202 [main] INFO  Utiles.PedidoUtilesXML - Pedidos cargados: 1. Pedidos descartados: 17
+2026-11-29 13:37:02.567 [main] ERROR Utiles.ClienteUtilesXML - CLIENTE C06 - email: Formato de email no válido
+2026-11-29 13:37:02.568 [main] ERROR Utiles.ClienteUtilesXML - CLIENTE C07 - nombre: Campo obligatorio ausente
+2026-11-29 13:37:02.569 [main] ERROR Utiles.ClienteUtilesXML - CLIENTE C8 - id: Formato de id no válido (Cnn)
+2026-11-29 13:37:02.569 [main] ERROR Utiles.ClienteUtilesXML - el id C02 está repetido.
+2026-11-29 13:37:02.569 [main] ERROR Utiles.ClienteUtilesXML - CLIENTE C09 - ciudad: Campo obligatorio ausente
+2026-11-29 13:37:02.569 [main] INFO  Utiles.ClienteUtilesXML - Clientes cargados: 5. Clientes descartados: 5
+2026-11-29 13:37:02.573 [main] ERROR Utiles.ProductoUtilesXML - PRODUCTO P008 - precio: El precio debe ser mayor que 0
+2026-11-29 13:37:02.573 [main] ERROR Utiles.ProductoUtilesXML - PRODUCTO P009 - precio: Valor numérico no válido
+2026-11-29 13:37:02.574 [main] ERROR Utiles.ProductoUtilesXML - PRODUCTO P010 - stock: El stock no puede ser negativo
+2026-11-29 13:37:02.574 [main] ERROR Utiles.ProductoUtilesXML - PRODUCTO P011 - categoria: Categoría no permitida
+2026-11-29 13:37:02.574 [main] ERROR Utiles.ProductoUtilesXML - PRODUCTO X012 - codigo: Formato de código no válido (Pnnn)
+2026-11-29 13:37:02.574 [main] ERROR Utiles.ProductoUtilesXML - el id P004 está repetido.
+2026-11-29 13:37:02.574 [main] ERROR Utiles.ProductoUtilesXML - PRODUCTO P013 - precio: El precio admite como máximo 2 decimales
+2026-11-29 13:37:02.574 [main] ERROR Utiles.ProductoUtilesXML - PRODUCTO P014 - titulo: Campo obligatorio ausente
+2026-11-29 13:37:02.574 [main] INFO  Utiles.ProductoUtilesXML - Productos cargados: 7. Productos descartados: 8
+2026-11-29 13:37:02.580 [main] INFO  Utiles.PedidoUtilesXML - Pedidos cargados: 18. Pedidos descartados: 0
+2026-11-29 13:39:05.072 [main] ERROR Utiles.ClienteUtilesXML - CLIENTE C06 - email: Formato de email no válido
+2026-11-29 13:39:05.074 [main] ERROR Utiles.ClienteUtilesXML - CLIENTE C07 - nombre: Campo obligatorio ausente
+2026-11-29 13:39:05.074 [main] ERROR Utiles.ClienteUtilesXML - CLIENTE C8 - id: Formato de id no válido (Cnn)
+2026-11-29 13:39:05.074 [main] ERROR Utiles.ClienteUtilesXML - el id C02 está repetido.
+2026-11-29 13:39:05.074 [main] ERROR Utiles.ClienteUtilesXML - CLIENTE C09 - ciudad: Campo obligatorio ausente
+2026-11-29 13:39:05.074 [main] INFO  Utiles.ClienteUtilesXML - Clientes cargados: 5. Clientes descartados: 5
+2026-11-29 13:39:05.078 [main] ERROR Utiles.ProductoUtilesXML - PRODUCTO P008 - precio: El precio debe ser mayor que 0
+2026-11-29 13:39:05.080 [main] ERROR Utiles.ProductoUtilesXML - PRODUCTO P009 - precio: Valor numérico no válido
+2026-11-29 13:39:05.080 [main] ERROR Utiles.ProductoUtilesXML - PRODUCTO P010 - stock: El stock no puede ser negativo
+2026-11-29 13:39:05.080 [main] ERROR Utiles.ProductoUtilesXML - PRODUCTO P011 - categoria: Categoría no permitida
+2026-11-29 13:39:05.080 [main] ERROR Utiles.ProductoUtilesXML - PRODUCTO X012 - codigo: Formato de código no válido (Pnnn)
+2026-11-29 13:39:05.080 [main] ERROR Utiles.ProductoUtilesXML - el id P004 está repetido.
+2026-11-29 13:39:05.080 [main] ERROR Utiles.ProductoUtilesXML - PRODUCTO P013 - precio: El precio admite como máximo 2 decimales
+2026-11-29 13:39:05.080 [main] ERROR Utiles.ProductoUtilesXML - PRODUCTO P014 - titulo: Campo obligatorio ausente
+2026-11-29 13:39:05.080 [main] INFO  Utiles.ProductoUtilesXML - Productos cargados: 7. Productos descartados: 8
+2026-11-29 13:39:05.086 [main] INFO  Utiles.PedidoUtilesXML - Pedidos cargados: 18. Pedidos descartados: 0
+2026-11-29 13:42:06.512 [main] ERROR Utiles.ClienteUtilesXML - CLIENTE C06 - email: Formato de email no válido
+2026-11-29 13:42:06.514 [main] ERROR Utiles.ClienteUtilesXML - CLIENTE C07 - nombre: Campo obligatorio ausente
+2026-11-29 13:42:06.514 [main] ERROR Utiles.ClienteUtilesXML - CLIENTE C8 - id: Formato de id no válido (Cnn)
+2026-11-29 13:42:06.514 [main] ERROR Utiles.ClienteUtilesXML - el id C02 está repetido.
+2026-11-29 13:42:06.514 [main] ERROR Utiles.ClienteUtilesXML - CLIENTE C09 - ciudad: Campo obligatorio ausente
+2026-11-29 13:42:06.514 [main] INFO  Utiles.ClienteUtilesXML - Clientes cargados: 5. Clientes descartados: 5
+2026-11-29 13:42:06.518 [main] ERROR Utiles.ProductoUtilesXML - PRODUCTO P008 - precio: El precio debe ser mayor que 0
+2026-11-29 13:42:06.518 [main] ERROR Utiles.ProductoUtilesXML - PRODUCTO P009 - precio: Valor numérico no válido
+2026-11-29 13:42:06.519 [main] ERROR Utiles.ProductoUtilesXML - PRODUCTO P010 - stock: El stock no puede ser negativo
+2026-11-29 13:42:06.519 [main] ERROR Utiles.ProductoUtilesXML - PRODUCTO P011 - categoria: Categoría no permitida
+2026-11-29 13:42:06.519 [main] ERROR Utiles.ProductoUtilesXML - PRODUCTO X012 - codigo: Formato de código no válido (Pnnn)
+2026-11-29 13:42:06.519 [main] ERROR Utiles.ProductoUtilesXML - el id P004 está repetido.
+2026-11-29 13:42:06.520 [main] ERROR Utiles.ProductoUtilesXML - PRODUCTO P013 - precio: El precio admite como máximo 2 decimales
+2026-11-29 13:42:06.520 [main] ERROR Utiles.ProductoUtilesXML - PRODUCTO P014 - titulo: Campo obligatorio ausente
+2026-11-29 13:42:06.520 [main] INFO  Utiles.ProductoUtilesXML - Productos cargados: 7. Productos descartados: 8
+2026-11-29 13:42:06.524 [main] ERROR Utiles.PedidoUtilesXML - PEDIDO PED010 - fecha: Fecha no válida (yyyy-MM-dd)
+2026-11-29 13:42:06.524 [main] ERROR Utiles.PedidoUtilesXML - PEDIDO PED011 - fecha: Fecha no válida (yyyy-MM-dd)
+2026-11-29 13:42:06.524 [main] ERROR Utiles.PedidoUtilesXML - PEDIDO PED012 - estado: Estado no permitido
+2026-11-29 13:42:06.525 [main] ERROR Utiles.PedidoUtilesXML - El id PED001 está repetido.
+2026-11-29 13:42:06.525 [main] ERROR Utiles.PedidoUtilesXML - PEDIDO PED013 - linea: El pedido debe tener al menos una línea
+2026-11-29 13:42:06.525 [main] ERROR Utiles.PedidoUtilesXML - PEDIDO PED014 - cantidad: La cantidad debe ser mayor que 0
+2026-11-29 13:42:06.526 [main] ERROR Utiles.PedidoUtilesXML - PEDIDO PED015 - cantidad: Valor entero no válido
+2026-11-29 13:42:06.526 [main] ERROR Utiles.PedidoUtilesXML - PEDIDO PED016 - fecha: La fecha no puede ser posterior a hoy
+2026-11-29 13:42:06.526 [main] INFO  Utiles.PedidoUtilesXML - Pedidos cargados: 10. Pedidos descartados: 8
+2026-11-29 13:43:04.558 [main] ERROR Utiles.ClienteUtilesXML - CLIENTE C06 - email: Formato de email no válido
+2026-11-29 13:43:04.560 [main] ERROR Utiles.ClienteUtilesXML - CLIENTE C07 - nombre: Campo obligatorio ausente
+2026-11-29 13:43:04.560 [main] ERROR Utiles.ClienteUtilesXML - CLIENTE C8 - id: Formato de id no válido (Cnn)
+2026-11-29 13:43:04.560 [main] ERROR Utiles.ClienteUtilesXML - el id C02 está repetido.
+2026-11-29 13:43:04.560 [main] ERROR Utiles.ClienteUtilesXML - CLIENTE C09 - ciudad: Campo obligatorio ausente
+2026-11-29 13:43:04.560 [main] INFO  Utiles.ClienteUtilesXML - Clientes cargados: 5. Clientes descartados: 5
+2026-11-29 13:43:04.564 [main] ERROR Utiles.ProductoUtilesXML - PRODUCTO P008 - precio: El precio debe ser mayor que 0
+2026-11-29 13:43:04.565 [main] ERROR Utiles.ProductoUtilesXML - PRODUCTO P009 - precio: Valor numérico no válido
+2026-11-29 13:43:04.565 [main] ERROR Utiles.ProductoUtilesXML - PRODUCTO P010 - stock: El stock no puede ser negativo
+2026-11-29 13:43:04.565 [main] ERROR Utiles.ProductoUtilesXML - PRODUCTO P011 - categoria: Categoría no permitida
+2026-11-29 13:43:04.565 [main] ERROR Utiles.ProductoUtilesXML - PRODUCTO X012 - codigo: Formato de código no válido (Pnnn)
+2026-11-29 13:43:04.565 [main] ERROR Utiles.ProductoUtilesXML - el id P004 está repetido.
+2026-11-29 13:43:04.565 [main] ERROR Utiles.ProductoUtilesXML - PRODUCTO P013 - precio: El precio admite como máximo 2 decimales
+2026-11-29 13:43:04.566 [main] ERROR Utiles.ProductoUtilesXML - PRODUCTO P014 - titulo: Campo obligatorio ausente
+2026-11-29 13:43:04.566 [main] INFO  Utiles.ProductoUtilesXML - Productos cargados: 7. Productos descartados: 8
+2026-11-29 13:43:04.570 [main] ERROR Utiles.PedidoUtilesXML - PEDIDO PED010 - fecha: Fecha no válida (yyyy-MM-dd)
+2026-11-29 13:43:04.570 [main] ERROR Utiles.PedidoUtilesXML - PEDIDO PED011 - fecha: Fecha no válida (yyyy-MM-dd)
+2026-11-29 13:43:04.570 [main] ERROR Utiles.PedidoUtilesXML - PEDIDO PED012 - estado: Estado no permitido
+2026-11-29 13:43:04.571 [main] ERROR Utiles.PedidoUtilesXML - El id PED001 está repetido.
+2026-11-29 13:43:04.571 [main] ERROR Utiles.PedidoUtilesXML - PEDIDO PED013 - linea: El pedido debe tener al menos una línea
+2026-11-29 13:43:04.571 [main] ERROR Utiles.PedidoUtilesXML - PEDIDO PED014 - cantidad: La cantidad debe ser mayor que 0
+2026-11-29 13:43:04.571 [main] ERROR Utiles.PedidoUtilesXML - PEDIDO PED015 - cantidad: Valor entero no válido
+2026-11-29 13:43:04.571 [main] ERROR Utiles.PedidoUtilesXML - PEDIDO PED016 - fecha: La fecha no puede ser posterior a hoy
+2026-11-29 13:43:04.571 [main] INFO  Utiles.PedidoUtilesXML - Pedidos cargados: 10. Pedidos descartados: 8
+2026-11-29 15:41:53.250 [main] ERROR Utiles.ClienteUtilesXML - CLIENTE C06 - email: Formato de email no válido
+2026-11-29 15:41:53.252 [main] ERROR Utiles.ClienteUtilesXML - CLIENTE C07 - nombre: Campo obligatorio ausente
+2026-11-29 15:41:53.252 [main] ERROR Utiles.ClienteUtilesXML - CLIENTE C8 - id: Formato de id no válido (Cnn)
+2026-11-29 15:41:53.252 [main] ERROR Utiles.ClienteUtilesXML - el id C02 está repetido.
+2026-11-29 15:41:53.252 [main] ERROR Utiles.ClienteUtilesXML - CLIENTE C09 - ciudad: Campo obligatorio ausente
+2026-11-29 15:41:53.252 [main] INFO  Utiles.ClienteUtilesXML - Clientes cargados: 5. Clientes descartados: 5
+2026-11-29 15:41:53.256 [main] ERROR Utiles.ProductoUtilesXML - PRODUCTO P008 - precio: El precio debe ser mayor que 0
+2026-11-29 15:41:53.256 [main] ERROR Utiles.ProductoUtilesXML - PRODUCTO P009 - precio: Valor numérico no válido
+2026-11-29 15:41:53.256 [main] ERROR Utiles.ProductoUtilesXML - PRODUCTO P010 - stock: El stock no puede ser negativo
+2026-11-29 15:41:53.257 [main] ERROR Utiles.ProductoUtilesXML - PRODUCTO P011 - categoria: Categoría no permitida
+2026-11-29 15:41:53.257 [main] ERROR Utiles.ProductoUtilesXML - PRODUCTO X012 - codigo: Formato de código no válido (Pnnn)
+2026-11-29 15:41:53.257 [main] ERROR Utiles.ProductoUtilesXML - el id P004 está repetido.
+2026-11-29 15:41:53.257 [main] ERROR Utiles.ProductoUtilesXML - PRODUCTO P013 - precio: El precio admite como máximo 2 decimales
+2026-11-29 15:41:53.257 [main] ERROR Utiles.ProductoUtilesXML - PRODUCTO P014 - titulo: Campo obligatorio ausente
+2026-11-29 15:41:53.257 [main] INFO  Utiles.ProductoUtilesXML - Productos cargados: 7. Productos descartados: 8
+2026-11-29 15:41:53.262 [main] ERROR Utiles.PedidoUtilesXML - PEDIDO PED010 - fecha: Fecha no válida (yyyy-MM-dd)
+2026-11-29 15:41:53.263 [main] ERROR Utiles.PedidoUtilesXML - PEDIDO PED011 - fecha: Fecha no válida (yyyy-MM-dd)
+2026-11-29 15:41:53.263 [main] ERROR Utiles.PedidoUtilesXML - PEDIDO PED012 - estado: Estado no permitido
+2026-11-29 15:41:53.263 [main] ERROR Utiles.PedidoUtilesXML - El id PED001 está repetido.
+2026-11-29 15:41:53.263 [main] ERROR Utiles.PedidoUtilesXML - PEDIDO PED013 - linea: El pedido debe tener al menos una línea
+2026-11-29 15:41:53.263 [main] ERROR Utiles.PedidoUtilesXML - PEDIDO PED014 - cantidad: La cantidad debe ser mayor que 0
+2026-11-29 15:41:53.263 [main] ERROR Utiles.PedidoUtilesXML - PEDIDO PED015 - cantidad: Valor entero no válido
+2026-11-29 15:41:53.263 [main] ERROR Utiles.PedidoUtilesXML - PEDIDO PED016 - fecha: La fecha no puede ser posterior a hoy
+2026-11-29 15:41:53.263 [main] INFO  Utiles.PedidoUtilesXML - Pedidos cargados: 10. Pedidos descartados: 8
+2026-11-29 15:41:53.270 [main] ERROR Service.Producto.ProductoService - Error al escribir el fichero XML: java.io.FileNotFoundException: src\main\resources\salida\productos_ordenados.xml (El sistema no puede encontrar la ruta especificada)
+2026-11-29 15:43:11.573 [main] ERROR Utiles.ClienteUtilesXML - CLIENTE C06 - email: Formato de email no válido
+2026-11-29 15:43:11.575 [main] ERROR Utiles.ClienteUtilesXML - CLIENTE C07 - nombre: Campo obligatorio ausente
+2026-11-29 15:43:11.575 [main] ERROR Utiles.ClienteUtilesXML - CLIENTE C8 - id: Formato de id no válido (Cnn)
+2026-11-29 15:43:11.575 [main] ERROR Utiles.ClienteUtilesXML - el id C02 está repetido.
+2026-11-29 15:43:11.575 [main] ERROR Utiles.ClienteUtilesXML - CLIENTE C09 - ciudad: Campo obligatorio ausente
+2026-11-29 15:43:11.575 [main] INFO  Utiles.ClienteUtilesXML - Clientes cargados: 5. Clientes descartados: 5
+2026-11-29 15:43:11.578 [main] ERROR Utiles.ProductoUtilesXML - PRODUCTO P008 - precio: El precio debe ser mayor que 0
+2026-11-29 15:43:11.579 [main] ERROR Utiles.ProductoUtilesXML - PRODUCTO P009 - precio: Valor numérico no válido
+2026-11-29 15:43:11.579 [main] ERROR Utiles.ProductoUtilesXML - PRODUCTO P010 - stock: El stock no puede ser negativo
+2026-11-29 15:43:11.579 [main] ERROR Utiles.ProductoUtilesXML - PRODUCTO P011 - categoria: Categoría no permitida
+2026-11-29 15:43:11.579 [main] ERROR Utiles.ProductoUtilesXML - PRODUCTO X012 - codigo: Formato de código no válido (Pnnn)
+2026-11-29 15:43:11.579 [main] ERROR Utiles.ProductoUtilesXML - el id P004 está repetido.
+2026-11-29 15:43:11.579 [main] ERROR Utiles.ProductoUtilesXML - PRODUCTO P013 - precio: El precio admite como máximo 2 decimales
+2026-11-29 15:43:11.580 [main] ERROR Utiles.ProductoUtilesXML - PRODUCTO P014 - titulo: Campo obligatorio ausente
+2026-11-29 15:43:11.580 [main] INFO  Utiles.ProductoUtilesXML - Productos cargados: 7. Productos descartados: 8
+2026-11-29 15:43:11.584 [main] ERROR Utiles.PedidoUtilesXML - PEDIDO PED010 - fecha: Fecha no válida (yyyy-MM-dd)
+2026-11-29 15:43:11.584 [main] ERROR Utiles.PedidoUtilesXML - PEDIDO PED011 - fecha: Fecha no válida (yyyy-MM-dd)
+2026-11-29 15:43:11.585 [main] ERROR Utiles.PedidoUtilesXML - PEDIDO PED012 - estado: Estado no permitido
+2026-11-29 15:43:11.585 [main] ERROR Utiles.PedidoUtilesXML - El id PED001 está repetido.
+2026-11-29 15:43:11.585 [main] ERROR Utiles.PedidoUtilesXML - PEDIDO PED013 - linea: El pedido debe tener al menos una línea
+2026-11-29 15:43:11.585 [main] ERROR Utiles.PedidoUtilesXML - PEDIDO PED014 - cantidad: La cantidad debe ser mayor que 0
+2026-11-29 15:43:11.585 [main] ERROR Utiles.PedidoUtilesXML - PEDIDO PED015 - cantidad: Valor entero no válido
+2026-11-29 15:43:11.585 [main] ERROR Utiles.PedidoUtilesXML - PEDIDO PED016 - fecha: La fecha no puede ser posterior a hoy
+2026-11-29 15:43:11.585 [main] INFO  Utiles.PedidoUtilesXML - Pedidos cargados: 10. Pedidos descartados: 8
+2026-11-29 15:43:33.977 [main] ERROR Utiles.ClienteUtilesXML - CLIENTE C06 - email: Formato de email no válido
+2026-11-29 15:43:33.979 [main] ERROR Utiles.ClienteUtilesXML - CLIENTE C07 - nombre: Campo obligatorio ausente
+2026-11-29 15:43:33.979 [main] ERROR Utiles.ClienteUtilesXML - CLIENTE C8 - id: Formato de id no válido (Cnn)
+2026-11-29 15:43:33.979 [main] ERROR Utiles.ClienteUtilesXML - el id C02 está repetido.
+2026-11-29 15:43:33.979 [main] ERROR Utiles.ClienteUtilesXML - CLIENTE C09 - ciudad: Campo obligatorio ausente
+2026-11-29 15:43:33.979 [main] INFO  Utiles.ClienteUtilesXML - Clientes cargados: 5. Clientes descartados: 5
+2026-11-29 15:43:33.983 [main] ERROR Utiles.ProductoUtilesXML - PRODUCTO P008 - precio: El precio debe ser mayor que 0
+2026-11-29 15:43:33.983 [main] ERROR Utiles.ProductoUtilesXML - PRODUCTO P009 - precio: Valor numérico no válido
+2026-11-29 15:43:33.983 [main] ERROR Utiles.ProductoUtilesXML - PRODUCTO P010 - stock: El stock no puede ser negativo
+2026-11-29 15:43:33.983 [main] ERROR Utiles.ProductoUtilesXML - PRODUCTO P011 - categoria: Categoría no permitida
+2026-11-29 15:43:33.983 [main] ERROR Utiles.ProductoUtilesXML - PRODUCTO X012 - codigo: Formato de código no válido (Pnnn)
+2026-11-29 15:43:33.983 [main] ERROR Utiles.ProductoUtilesXML - el id P004 está repetido.
+2026-11-29 15:43:33.984 [main] ERROR Utiles.ProductoUtilesXML - PRODUCTO P013 - precio: El precio admite como máximo 2 decimales
+2026-11-29 15:43:33.984 [main] ERROR Utiles.ProductoUtilesXML - PRODUCTO P014 - titulo: Campo obligatorio ausente
+2026-11-29 15:43:33.984 [main] INFO  Utiles.ProductoUtilesXML - Productos cargados: 7. Productos descartados: 8
+2026-11-29 15:43:33.988 [main] ERROR Utiles.PedidoUtilesXML - PEDIDO PED010 - fecha: Fecha no válida (yyyy-MM-dd)
+2026-11-29 15:43:33.989 [main] ERROR Utiles.PedidoUtilesXML - PEDIDO PED011 - fecha: Fecha no válida (yyyy-MM-dd)
+2026-11-29 15:43:33.989 [main] ERROR Utiles.PedidoUtilesXML - PEDIDO PED012 - estado: Estado no permitido
+2026-11-29 15:43:33.989 [main] ERROR Utiles.PedidoUtilesXML - El id PED001 está repetido.
+2026-11-29 15:43:33.989 [main] ERROR Utiles.PedidoUtilesXML - PEDIDO PED013 - linea: El pedido debe tener al menos una línea
+2026-11-29 15:43:33.989 [main] ERROR Utiles.PedidoUtilesXML - PEDIDO PED014 - cantidad: La cantidad debe ser mayor que 0
+2026-11-29 15:43:33.989 [main] ERROR Utiles.PedidoUtilesXML - PEDIDO PED015 - cantidad: Valor entero no válido
+2026-11-29 15:43:33.989 [main] ERROR Utiles.PedidoUtilesXML - PEDIDO PED016 - fecha: La fecha no puede ser posterior a hoy
+2026-11-29 15:43:33.990 [main] INFO  Utiles.PedidoUtilesXML - Pedidos cargados: 10. Pedidos descartados: 8
+2026-11-29 15:45:34.250 [main] ERROR Utiles.ClienteUtilesXML - CLIENTE C06 - email: Formato de email no válido
+2026-11-29 15:45:34.251 [main] ERROR Utiles.ClienteUtilesXML - CLIENTE C07 - nombre: Campo obligatorio ausente
+2026-11-29 15:45:34.252 [main] ERROR Utiles.ClienteUtilesXML - CLIENTE C8 - id: Formato de id no válido (Cnn)
+2026-11-29 15:45:34.252 [main] ERROR Utiles.ClienteUtilesXML - el id C02 está repetido.
+2026-11-29 15:45:34.252 [main] ERROR Utiles.ClienteUtilesXML - CLIENTE C09 - ciudad: Campo obligatorio ausente
+2026-11-29 15:45:34.252 [main] INFO  Utiles.ClienteUtilesXML - Clientes cargados: 5. Clientes descartados: 5
+2026-11-29 15:45:34.256 [main] ERROR Utiles.ProductoUtilesXML - PRODUCTO P008 - precio: El precio debe ser mayor que 0
+2026-11-29 15:45:34.256 [main] ERROR Utiles.ProductoUtilesXML - PRODUCTO P009 - precio: Valor numérico no válido
+2026-11-29 15:45:34.256 [main] ERROR Utiles.ProductoUtilesXML - PRODUCTO P010 - stock: El stock no puede ser negativo
+2026-11-29 15:45:34.256 [main] ERROR Utiles.ProductoUtilesXML - PRODUCTO P011 - categoria: Categoría no permitida
+2026-11-29 15:45:34.256 [main] ERROR Utiles.ProductoUtilesXML - PRODUCTO X012 - codigo: Formato de código no válido (Pnnn)
+2026-11-29 15:45:34.257 [main] ERROR Utiles.ProductoUtilesXML - el id P004 está repetido.
+2026-11-29 15:45:34.257 [main] ERROR Utiles.ProductoUtilesXML - PRODUCTO P013 - precio: El precio admite como máximo 2 decimales
+2026-11-29 15:45:34.257 [main] ERROR Utiles.ProductoUtilesXML - PRODUCTO P014 - titulo: Campo obligatorio ausente
+2026-11-29 15:45:34.257 [main] INFO  Utiles.ProductoUtilesXML - Productos cargados: 7. Productos descartados: 8
+2026-11-29 15:45:34.262 [main] ERROR Utiles.PedidoUtilesXML - PEDIDO PED010 - fecha: Fecha no válida (yyyy-MM-dd)
+2026-11-29 15:45:34.262 [main] ERROR Utiles.PedidoUtilesXML - PEDIDO PED011 - fecha: Fecha no válida (yyyy-MM-dd)
+2026-11-29 15:45:34.262 [main] ERROR Utiles.PedidoUtilesXML - PEDIDO PED012 - estado: Estado no permitido
+2026-11-29 15:45:34.262 [main] ERROR Utiles.PedidoUtilesXML - El id PED001 está repetido.
+2026-11-29 15:45:34.262 [main] ERROR Utiles.PedidoUtilesXML - PEDIDO PED013 - linea: El pedido debe tener al menos una línea
+2026-11-29 15:45:34.262 [main] ERROR Utiles.PedidoUtilesXML - PEDIDO PED014 - cantidad: La cantidad debe ser mayor que 0
+2026-11-29 15:45:34.263 [main] ERROR Utiles.PedidoUtilesXML - PEDIDO PED015 - cantidad: Valor entero no válido
+2026-11-29 15:45:34.263 [main] ERROR Utiles.PedidoUtilesXML - PEDIDO PED016 - fecha: La fecha no puede ser posterior a hoy
+2026-11-29 15:45:34.263 [main] INFO  Utiles.PedidoUtilesXML - Pedidos cargados: 10. Pedidos descartados: 8
+2026-11-29 15:47:54.448 [main] ERROR Utiles.ClienteUtilesXML - CLIENTE C06 - email: Formato de email no válido
+2026-11-29 15:47:54.449 [main] ERROR Utiles.ClienteUtilesXML - CLIENTE C07 - nombre: Campo obligatorio ausente
+2026-11-29 15:47:54.449 [main] ERROR Utiles.ClienteUtilesXML - CLIENTE C8 - id: Formato de id no válido (Cnn)
+2026-11-29 15:47:54.449 [main] ERROR Utiles.ClienteUtilesXML - el id C02 está repetido.
+2026-11-29 15:47:54.449 [main] ERROR Utiles.ClienteUtilesXML - CLIENTE C09 - ciudad: Campo obligatorio ausente
+2026-11-29 15:47:54.449 [main] INFO  Utiles.ClienteUtilesXML - Clientes cargados: 5. Clientes descartados: 5
+2026-11-29 15:47:54.454 [main] ERROR Utiles.ProductoUtilesXML - PRODUCTO P008 - precio: El precio debe ser mayor que 0
+2026-11-29 15:47:54.454 [main] ERROR Utiles.ProductoUtilesXML - PRODUCTO P009 - precio: Valor numérico no válido
+2026-11-29 15:47:54.454 [main] ERROR Utiles.ProductoUtilesXML - PRODUCTO P010 - stock: El stock no puede ser negativo
+2026-11-29 15:47:54.454 [main] ERROR Utiles.ProductoUtilesXML - PRODUCTO P011 - categoria: Categoría no permitida
+2026-11-29 15:47:54.455 [main] ERROR Utiles.ProductoUtilesXML - PRODUCTO X012 - codigo: Formato de código no válido (Pnnn)
+2026-11-29 15:47:54.455 [main] ERROR Utiles.ProductoUtilesXML - el id P004 está repetido.
+2026-11-29 15:47:54.455 [main] ERROR Utiles.ProductoUtilesXML - PRODUCTO P013 - precio: El precio admite como máximo 2 decimales
+2026-11-29 15:47:54.455 [main] ERROR Utiles.ProductoUtilesXML - PRODUCTO P014 - titulo: Campo obligatorio ausente
+2026-11-29 15:47:54.455 [main] INFO  Utiles.ProductoUtilesXML - Productos cargados: 7. Productos descartados: 8
+2026-11-29 15:47:54.460 [main] ERROR Utiles.PedidoUtilesXML - PEDIDO PED010 - fecha: Fecha no válida (yyyy-MM-dd)
+2026-11-29 15:47:54.460 [main] ERROR Utiles.PedidoUtilesXML - PEDIDO PED011 - fecha: Fecha no válida (yyyy-MM-dd)
+2026-11-29 15:47:54.460 [main] ERROR Utiles.PedidoUtilesXML - PEDIDO PED012 - estado: Estado no permitido
+2026-11-29 15:47:54.460 [main] ERROR Utiles.PedidoUtilesXML - El id PED001 está repetido.
+2026-11-29 15:47:54.461 [main] ERROR Utiles.PedidoUtilesXML - PEDIDO PED013 - linea: El pedido debe tener al menos una línea
+2026-11-29 15:47:54.461 [main] ERROR Utiles.PedidoUtilesXML - PEDIDO PED014 - cantidad: La cantidad debe ser mayor que 0
+2026-11-29 15:47:54.461 [main] ERROR Utiles.PedidoUtilesXML - PEDIDO PED015 - cantidad: Valor entero no válido
+2026-11-29 15:47:54.461 [main] ERROR Utiles.PedidoUtilesXML - PEDIDO PED016 - fecha: La fecha no puede ser posterior a hoy
+2026-11-29 15:47:54.461 [main] INFO  Utiles.PedidoUtilesXML - Pedidos cargados: 10. Pedidos descartados: 8
+2026-11-29 15:48:04.844 [main] ERROR Utiles.ClienteUtilesXML - CLIENTE C06 - email: Formato de email no válido
+2026-11-29 15:48:04.845 [main] ERROR Utiles.ClienteUtilesXML - CLIENTE C07 - nombre: Campo obligatorio ausente
+2026-11-29 15:48:04.846 [main] ERROR Utiles.ClienteUtilesXML - CLIENTE C8 - id: Formato de id no válido (Cnn)
+2026-11-29 15:48:04.846 [main] ERROR Utiles.ClienteUtilesXML - el id C02 está repetido.
+2026-11-29 15:48:04.846 [main] ERROR Utiles.ClienteUtilesXML - CLIENTE C09 - ciudad: Campo obligatorio ausente
+2026-11-29 15:48:04.846 [main] INFO  Utiles.ClienteUtilesXML - Clientes cargados: 5. Clientes descartados: 5
+2026-11-29 15:48:04.849 [main] ERROR Utiles.ProductoUtilesXML - PRODUCTO P008 - precio: El precio debe ser mayor que 0
+2026-11-29 15:48:04.849 [main] ERROR Utiles.ProductoUtilesXML - PRODUCTO P009 - precio: Valor numérico no válido
+2026-11-29 15:48:04.849 [main] ERROR Utiles.ProductoUtilesXML - PRODUCTO P010 - stock: El stock no puede ser negativo
+2026-11-29 15:48:04.849 [main] ERROR Utiles.ProductoUtilesXML - PRODUCTO P011 - categoria: Categoría no permitida
+2026-11-29 15:48:04.850 [main] ERROR Utiles.ProductoUtilesXML - PRODUCTO X012 - codigo: Formato de código no válido (Pnnn)
+2026-11-29 15:48:04.850 [main] ERROR Utiles.ProductoUtilesXML - el id P004 está repetido.
+2026-11-29 15:48:04.850 [main] ERROR Utiles.ProductoUtilesXML - PRODUCTO P013 - precio: El precio admite como máximo 2 decimales
+2026-11-29 15:48:04.850 [main] ERROR Utiles.ProductoUtilesXML - PRODUCTO P014 - titulo: Campo obligatorio ausente
+2026-11-29 15:48:04.850 [main] INFO  Utiles.ProductoUtilesXML - Productos cargados: 7. Productos descartados: 8
+2026-11-29 15:48:04.854 [main] ERROR Utiles.PedidoUtilesXML - PEDIDO PED010 - fecha: Fecha no válida (yyyy-MM-dd)
+2026-11-29 15:48:04.854 [main] ERROR Utiles.PedidoUtilesXML - PEDIDO PED011 - fecha: Fecha no válida (yyyy-MM-dd)
+2026-11-29 15:48:04.854 [main] ERROR Utiles.PedidoUtilesXML - PEDIDO PED012 - estado: Estado no permitido
+2026-11-29 15:48:04.855 [main] ERROR Utiles.PedidoUtilesXML - El id PED001 está repetido.
+2026-11-29 15:48:04.855 [main] ERROR Utiles.PedidoUtilesXML - PEDIDO PED013 - linea: El pedido debe tener al menos una línea
+2026-11-29 15:48:04.855 [main] ERROR Utiles.PedidoUtilesXML - PEDIDO PED014 - cantidad: La cantidad debe ser mayor que 0
+2026-11-29 15:48:04.855 [main] ERROR Utiles.PedidoUtilesXML - PEDIDO PED015 - cantidad: Valor entero no válido
+2026-11-29 15:48:04.855 [main] ERROR Utiles.PedidoUtilesXML - PEDIDO PED016 - fecha: La fecha no puede ser posterior a hoy
+2026-11-29 15:48:04.855 [main] INFO  Utiles.PedidoUtilesXML - Pedidos cargados: 10. Pedidos descartados: 8
+2026-11-29 15:48:12.822 [main] ERROR Utiles.ClienteUtilesXML - CLIENTE C06 - email: Formato de email no válido
+2026-11-29 15:48:12.823 [main] ERROR Utiles.ClienteUtilesXML - CLIENTE C07 - nombre: Campo obligatorio ausente
+2026-11-29 15:48:12.823 [main] ERROR Utiles.ClienteUtilesXML - CLIENTE C8 - id: Formato de id no válido (Cnn)
+2026-11-29 15:48:12.824 [main] ERROR Utiles.ClienteUtilesXML - el id C02 está repetido.
+2026-11-29 15:48:12.824 [main] ERROR Utiles.ClienteUtilesXML - CLIENTE C09 - ciudad: Campo obligatorio ausente
+2026-11-29 15:48:12.824 [main] INFO  Utiles.ClienteUtilesXML - Clientes cargados: 5. Clientes descartados: 5
+2026-11-29 15:48:12.827 [main] ERROR Utiles.ProductoUtilesXML - PRODUCTO P008 - precio: El precio debe ser mayor que 0
+2026-11-29 15:48:12.827 [main] ERROR Utiles.ProductoUtilesXML - PRODUCTO P009 - precio: Valor numérico no válido
+2026-11-29 15:48:12.827 [main] ERROR Utiles.ProductoUtilesXML - PRODUCTO P010 - stock: El stock no puede ser negativo
+2026-11-29 15:48:12.828 [main] ERROR Utiles.ProductoUtilesXML - PRODUCTO P011 - categoria: Categoría no permitida
+2026-11-29 15:48:12.828 [main] ERROR Utiles.ProductoUtilesXML - PRODUCTO X012 - codigo: Formato de código no válido (Pnnn)
+2026-11-29 15:48:12.828 [main] ERROR Utiles.ProductoUtilesXML - el id P004 está repetido.
+2026-11-29 15:48:12.828 [main] ERROR Utiles.ProductoUtilesXML - PRODUCTO P013 - precio: El precio admite como máximo 2 decimales
+2026-11-29 15:48:12.828 [main] ERROR Utiles.ProductoUtilesXML - PRODUCTO P014 - titulo: Campo obligatorio ausente
+2026-11-29 15:48:12.829 [main] INFO  Utiles.ProductoUtilesXML - Productos cargados: 7. Productos descartados: 8
+2026-11-29 15:48:12.833 [main] ERROR Utiles.PedidoUtilesXML - PEDIDO PED010 - fecha: Fecha no válida (yyyy-MM-dd)
+2026-11-29 15:48:12.833 [main] ERROR Utiles.PedidoUtilesXML - PEDIDO PED011 - fecha: Fecha no válida (yyyy-MM-dd)
+2026-11-29 15:48:12.833 [main] ERROR Utiles.PedidoUtilesXML - PEDIDO PED012 - estado: Estado no permitido
+2026-11-29 15:48:12.833 [main] ERROR Utiles.PedidoUtilesXML - El id PED001 está repetido.
+2026-11-29 15:48:12.834 [main] ERROR Utiles.PedidoUtilesXML - PEDIDO PED013 - linea: El pedido debe tener al menos una línea
+2026-11-29 15:48:12.834 [main] ERROR Utiles.PedidoUtilesXML - PEDIDO PED014 - cantidad: La cantidad debe ser mayor que 0
+2026-11-29 15:48:12.834 [main] ERROR Utiles.PedidoUtilesXML - PEDIDO PED015 - cantidad: Valor entero no válido
+2026-11-29 15:48:12.834 [main] ERROR Utiles.PedidoUtilesXML - PEDIDO PED016 - fecha: La fecha no puede ser posterior a hoy
+2026-11-29 15:48:12.834 [main] INFO  Utiles.PedidoUtilesXML - Pedidos cargados: 10. Pedidos descartados: 8
+2026-11-29 15:48:23.781 [main] ERROR Utiles.ClienteUtilesXML - CLIENTE C06 - email: Formato de email no válido
+2026-11-29 15:48:23.782 [main] ERROR Utiles.ClienteUtilesXML - CLIENTE C07 - nombre: Campo obligatorio ausente
+2026-11-29 15:48:23.782 [main] ERROR Utiles.ClienteUtilesXML - CLIENTE C8 - id: Formato de id no válido (Cnn)
+2026-11-29 15:48:23.782 [main] ERROR Utiles.ClienteUtilesXML - el id C02 está repetido.
+2026-11-29 15:48:23.782 [main] ERROR Utiles.ClienteUtilesXML - CLIENTE C09 - ciudad: Campo obligatorio ausente
+2026-11-29 15:48:23.782 [main] INFO  Utiles.ClienteUtilesXML - Clientes cargados: 5. Clientes descartados: 5
+2026-11-29 15:48:23.786 [main] ERROR Utiles.ProductoUtilesXML - PRODUCTO P008 - precio: El precio debe ser mayor que 0
+2026-11-29 15:48:23.786 [main] ERROR Utiles.ProductoUtilesXML - PRODUCTO P009 - precio: Valor numérico no válido
+2026-11-29 15:48:23.787 [main] ERROR Utiles.ProductoUtilesXML - PRODUCTO P010 - stock: El stock no puede ser negativo
+2026-11-29 15:48:23.787 [main] ERROR Utiles.ProductoUtilesXML - PRODUCTO P011 - categoria: Categoría no permitida
+2026-11-29 15:48:23.787 [main] ERROR Utiles.ProductoUtilesXML - PRODUCTO X012 - codigo: Formato de código no válido (Pnnn)
+2026-11-29 15:48:23.787 [main] ERROR Utiles.ProductoUtilesXML - el id P004 está repetido.
+2026-11-29 15:48:23.787 [main] ERROR Utiles.ProductoUtilesXML - PRODUCTO P013 - precio: El precio admite como máximo 2 decimales
+2026-11-29 15:48:23.787 [main] ERROR Utiles.ProductoUtilesXML - PRODUCTO P014 - titulo: Campo obligatorio ausente
+2026-11-29 15:48:23.787 [main] INFO  Utiles.ProductoUtilesXML - Productos cargados: 7. Productos descartados: 8
+2026-11-29 15:48:23.792 [main] ERROR Utiles.PedidoUtilesXML - PEDIDO PED010 - fecha: Fecha no válida (yyyy-MM-dd)
+2026-11-29 15:48:23.792 [main] ERROR Utiles.PedidoUtilesXML - PEDIDO PED011 - fecha: Fecha no válida (yyyy-MM-dd)
+2026-11-29 15:48:23.792 [main] ERROR Utiles.PedidoUtilesXML - PEDIDO PED012 - estado: Estado no permitido
+2026-11-29 15:48:23.792 [main] ERROR Utiles.PedidoUtilesXML - El id PED001 está repetido.
+2026-11-29 15:48:23.793 [main] ERROR Utiles.PedidoUtilesXML - PEDIDO PED013 - linea: El pedido debe tener al menos una línea
+2026-11-29 15:48:23.793 [main] ERROR Utiles.PedidoUtilesXML - PEDIDO PED014 - cantidad: La cantidad debe ser mayor que 0
+2026-11-29 15:48:23.793 [main] ERROR Utiles.PedidoUtilesXML - PEDIDO PED015 - cantidad: Valor entero no válido
+2026-11-29 15:48:23.793 [main] ERROR Utiles.PedidoUtilesXML - PEDIDO PED016 - fecha: La fecha no puede ser posterior a hoy
+2026-11-29 15:48:23.793 [main] INFO  Utiles.PedidoUtilesXML - Pedidos cargados: 10. Pedidos descartados: 8
+2026-11-29 16:24:45.812 [main] ERROR Utiles.ClienteUtilesXML - CLIENTE C06 - email: Formato de email no válido
+2026-11-29 16:24:45.814 [main] ERROR Utiles.ClienteUtilesXML - CLIENTE C07 - nombre: Campo obligatorio ausente
+2026-11-29 16:24:45.814 [main] ERROR Utiles.ClienteUtilesXML - CLIENTE C8 - id: Formato de id no válido (Cnn)
+2026-11-29 16:24:45.814 [main] ERROR Utiles.ClienteUtilesXML - el id C02 está repetido.
+2026-11-29 16:24:45.814 [main] ERROR Utiles.ClienteUtilesXML - CLIENTE C09 - ciudad: Campo obligatorio ausente
+2026-11-29 16:24:45.814 [main] INFO  Utiles.ClienteUtilesXML - Clientes cargados: 5. Clientes descartados: 5
+2026-11-29 16:24:45.818 [main] ERROR Utiles.ProductoUtilesXML - PRODUCTO P008 - precio: El precio debe ser mayor que 0
+2026-11-29 16:24:45.818 [main] ERROR Utiles.ProductoUtilesXML - PRODUCTO P009 - precio: Valor numérico no válido
+2026-11-29 16:24:45.818 [main] ERROR Utiles.ProductoUtilesXML - PRODUCTO P010 - stock: El stock no puede ser negativo
+2026-11-29 16:24:45.818 [main] ERROR Utiles.ProductoUtilesXML - PRODUCTO P011 - categoria: Categoría no permitida
+2026-11-29 16:24:45.818 [main] ERROR Utiles.ProductoUtilesXML - PRODUCTO X012 - codigo: Formato de código no válido (Pnnn)
+2026-11-29 16:24:45.818 [main] ERROR Utiles.ProductoUtilesXML - el id P004 está repetido.
+2026-11-29 16:24:45.819 [main] ERROR Utiles.ProductoUtilesXML - PRODUCTO P013 - precio: El precio admite como máximo 2 decimales
+2026-11-29 16:24:45.819 [main] ERROR Utiles.ProductoUtilesXML - PRODUCTO P014 - titulo: Campo obligatorio ausente
+2026-11-29 16:24:45.819 [main] INFO  Utiles.ProductoUtilesXML - Productos cargados: 7. Productos descartados: 8
+2026-11-29 16:24:45.823 [main] ERROR Utiles.PedidoUtilesXML - PEDIDO PED010 - fecha: Fecha no válida (yyyy-MM-dd)
+2026-11-29 16:24:45.823 [main] ERROR Utiles.PedidoUtilesXML - PEDIDO PED011 - fecha: Fecha no válida (yyyy-MM-dd)
+2026-11-29 16:24:45.823 [main] ERROR Utiles.PedidoUtilesXML - PEDIDO PED012 - estado: Estado no permitido
+2026-11-29 16:24:45.824 [main] ERROR Utiles.PedidoUtilesXML - El id PED001 está repetido.
+2026-11-29 16:24:45.824 [main] ERROR Utiles.PedidoUtilesXML - PEDIDO PED013 - linea: El pedido debe tener al menos una línea
+2026-11-29 16:24:45.824 [main] ERROR Utiles.PedidoUtilesXML - PEDIDO PED014 - cantidad: La cantidad debe ser mayor que 0
+2026-11-29 16:24:45.824 [main] ERROR Utiles.PedidoUtilesXML - PEDIDO PED015 - cantidad: Valor entero no válido
+2026-11-29 16:24:45.824 [main] ERROR Utiles.PedidoUtilesXML - PEDIDO PED016 - fecha: La fecha no puede ser posterior a hoy
+2026-11-29 16:24:45.824 [main] INFO  Utiles.PedidoUtilesXML - Pedidos cargados: 10. Pedidos descartados: 8
+2026-11-29 16:26:14.350 [main] ERROR Utiles.ClienteUtilesXML - CLIENTE C06 - email: Formato de email no válido
+2026-11-29 16:26:14.351 [main] ERROR Utiles.ClienteUtilesXML - CLIENTE C07 - nombre: Campo obligatorio ausente
+2026-11-29 16:26:14.351 [main] ERROR Utiles.ClienteUtilesXML - CLIENTE C8 - id: Formato de id no válido (Cnn)
+2026-11-29 16:26:14.351 [main] ERROR Utiles.ClienteUtilesXML - el id C02 está repetido.
+2026-11-29 16:26:14.351 [main] ERROR Utiles.ClienteUtilesXML - CLIENTE C09 - ciudad: Campo obligatorio ausente
+2026-11-29 16:26:14.351 [main] INFO  Utiles.ClienteUtilesXML - Clientes cargados: 5. Clientes descartados: 5
+2026-11-29 16:26:14.354 [main] ERROR Utiles.ProductoUtilesXML - PRODUCTO P008 - precio: El precio debe ser mayor que 0
+2026-11-29 16:26:14.354 [main] ERROR Utiles.ProductoUtilesXML - PRODUCTO P009 - precio: Valor numérico no válido
+2026-11-29 16:26:14.355 [main] ERROR Utiles.ProductoUtilesXML - PRODUCTO P010 - stock: El stock no puede ser negativo
+2026-11-29 16:26:14.355 [main] ERROR Utiles.ProductoUtilesXML - PRODUCTO P011 - categoria: Categoría no permitida
+2026-11-29 16:26:14.355 [main] ERROR Utiles.ProductoUtilesXML - PRODUCTO X012 - codigo: Formato de código no válido (Pnnn)
+2026-11-29 16:26:14.355 [main] ERROR Utiles.ProductoUtilesXML - el id P004 está repetido.
+2026-11-29 16:26:14.355 [main] ERROR Utiles.ProductoUtilesXML - PRODUCTO P013 - precio: El precio admite como máximo 2 decimales
+2026-11-29 16:26:14.355 [main] ERROR Utiles.ProductoUtilesXML - PRODUCTO P014 - titulo: Campo obligatorio ausente
+2026-11-29 16:26:14.356 [main] INFO  Utiles.ProductoUtilesXML - Productos cargados: 7. Productos descartados: 8
+2026-11-29 16:26:14.360 [main] ERROR Utiles.PedidoUtilesXML - PEDIDO PED010 - fecha: Fecha no válida (yyyy-MM-dd)
+2026-11-29 16:26:14.360 [main] ERROR Utiles.PedidoUtilesXML - PEDIDO PED011 - fecha: Fecha no válida (yyyy-MM-dd)
+2026-11-29 16:26:14.360 [main] ERROR Utiles.PedidoUtilesXML - PEDIDO PED012 - estado: Estado no permitido
+2026-11-29 16:26:14.360 [main] ERROR Utiles.PedidoUtilesXML - El id PED001 está repetido.
+2026-11-29 16:26:14.360 [main] ERROR Utiles.PedidoUtilesXML - PEDIDO PED013 - linea: El pedido debe tener al menos una línea
+2026-11-29 16:26:14.360 [main] ERROR Utiles.PedidoUtilesXML - PEDIDO PED014 - cantidad: La cantidad debe ser mayor que 0
+2026-11-29 16:26:14.360 [main] ERROR Utiles.PedidoUtilesXML - PEDIDO PED015 - cantidad: Valor entero no válido
+2026-11-29 16:26:14.361 [main] ERROR Utiles.PedidoUtilesXML - PEDIDO PED016 - fecha: La fecha no puede ser posterior a hoy
+2026-11-29 16:26:14.361 [main] INFO  Utiles.PedidoUtilesXML - Pedidos cargados: 10. Pedidos descartados: 8
+2026-11-29 16:26:23.762 [main] ERROR Utiles.ClienteUtilesXML - CLIENTE C06 - email: Formato de email no válido
+2026-11-29 16:26:23.763 [main] ERROR Utiles.ClienteUtilesXML - CLIENTE C07 - nombre: Campo obligatorio ausente
+2026-11-29 16:26:23.763 [main] ERROR Utiles.ClienteUtilesXML - CLIENTE C8 - id: Formato de id no válido (Cnn)
+2026-11-29 16:26:23.763 [main] ERROR Utiles.ClienteUtilesXML - el id C02 está repetido.
+2026-11-29 16:26:23.763 [main] ERROR Utiles.ClienteUtilesXML - CLIENTE C09 - ciudad: Campo obligatorio ausente
+2026-11-29 16:26:23.763 [main] INFO  Utiles.ClienteUtilesXML - Clientes cargados: 5. Clientes descartados: 5
+2026-11-29 16:26:23.767 [main] ERROR Utiles.ProductoUtilesXML - PRODUCTO P008 - precio: El precio debe ser mayor que 0
+2026-11-29 16:26:23.767 [main] ERROR Utiles.ProductoUtilesXML - PRODUCTO P009 - precio: Valor numérico no válido
+2026-11-29 16:26:23.767 [main] ERROR Utiles.ProductoUtilesXML - PRODUCTO P010 - stock: El stock no puede ser negativo
+2026-11-29 16:26:23.767 [main] ERROR Utiles.ProductoUtilesXML - PRODUCTO P011 - categoria: Categoría no permitida
+2026-11-29 16:26:23.767 [main] ERROR Utiles.ProductoUtilesXML - PRODUCTO X012 - codigo: Formato de código no válido (Pnnn)
+2026-11-29 16:26:23.768 [main] ERROR Utiles.ProductoUtilesXML - el id P004 está repetido.
+2026-11-29 16:26:23.768 [main] ERROR Utiles.ProductoUtilesXML - PRODUCTO P013 - precio: El precio admite como máximo 2 decimales
+2026-11-29 16:26:23.768 [main] ERROR Utiles.ProductoUtilesXML - PRODUCTO P014 - titulo: Campo obligatorio ausente
+2026-11-29 16:26:23.768 [main] INFO  Utiles.ProductoUtilesXML - Productos cargados: 7. Productos descartados: 8
+2026-11-29 16:26:23.773 [main] ERROR Utiles.PedidoUtilesXML - PEDIDO PED010 - fecha: Fecha no válida (yyyy-MM-dd)
+2026-11-29 16:26:23.773 [main] ERROR Utiles.PedidoUtilesXML - PEDIDO PED011 - fecha: Fecha no válida (yyyy-MM-dd)
+2026-11-29 16:26:23.773 [main] ERROR Utiles.PedidoUtilesXML - PEDIDO PED012 - estado: Estado no permitido
+2026-11-29 16:26:23.773 [main] ERROR Utiles.PedidoUtilesXML - El id PED001 está repetido.
+2026-11-29 16:26:23.773 [main] ERROR Utiles.PedidoUtilesXML - PEDIDO PED013 - linea: El pedido debe tener al menos una línea
+2026-11-29 16:26:23.774 [main] ERROR Utiles.PedidoUtilesXML - PEDIDO PED014 - cantidad: La cantidad debe ser mayor que 0
+2026-11-29 16:26:23.774 [main] ERROR Utiles.PedidoUtilesXML - PEDIDO PED015 - cantidad: Valor entero no válido
+2026-11-29 16:26:23.774 [main] ERROR Utiles.PedidoUtilesXML - PEDIDO PED016 - fecha: La fecha no puede ser posterior a hoy
+2026-11-29 16:26:23.774 [main] INFO  Utiles.PedidoUtilesXML - Pedidos cargados: 10. Pedidos descartados: 8
+2026-11-29 16:28:05.705 [main] ERROR Utiles.ClienteUtilesXML - CLIENTE C06 - email: Formato de email no válido
+2026-11-29 16:28:05.706 [main] ERROR Utiles.ClienteUtilesXML - CLIENTE C07 - nombre: Campo obligatorio ausente
+2026-11-29 16:28:05.706 [main] ERROR Utiles.ClienteUtilesXML - CLIENTE C8 - id: Formato de id no válido (Cnn)
+2026-11-29 16:28:05.707 [main] ERROR Utiles.ClienteUtilesXML - el id C02 está repetido.
+2026-11-29 16:28:05.707 [main] ERROR Utiles.ClienteUtilesXML - CLIENTE C09 - ciudad: Campo obligatorio ausente
+2026-11-29 16:28:05.707 [main] INFO  Utiles.ClienteUtilesXML - Clientes cargados: 5. Clientes descartados: 5
+2026-11-29 16:28:05.711 [main] ERROR Utiles.ProductoUtilesXML - PRODUCTO P008 - precio: El precio debe ser mayor que 0
+2026-11-29 16:28:05.711 [main] ERROR Utiles.ProductoUtilesXML - PRODUCTO P009 - precio: Valor numérico no válido
+2026-11-29 16:28:05.712 [main] ERROR Utiles.ProductoUtilesXML - PRODUCTO P010 - stock: El stock no puede ser negativo
+2026-11-29 16:28:05.712 [main] ERROR Utiles.ProductoUtilesXML - PRODUCTO P011 - categoria: Categoría no permitida
+2026-11-29 16:28:05.712 [main] ERROR Utiles.ProductoUtilesXML - PRODUCTO X012 - codigo: Formato de código no válido (Pnnn)
+2026-11-29 16:28:05.712 [main] ERROR Utiles.ProductoUtilesXML - el id P004 está repetido.
+2026-11-29 16:28:05.712 [main] ERROR Utiles.ProductoUtilesXML - PRODUCTO P013 - precio: El precio admite como máximo 2 decimales
+2026-11-29 16:28:05.713 [main] ERROR Utiles.ProductoUtilesXML - PRODUCTO P014 - titulo: Campo obligatorio ausente
+2026-11-29 16:28:05.713 [main] INFO  Utiles.ProductoUtilesXML - Productos cargados: 7. Productos descartados: 8
+2026-11-29 16:28:05.717 [main] ERROR Utiles.PedidoUtilesXML - PEDIDO PED010 - fecha: Fecha no válida (yyyy-MM-dd)
+2026-11-29 16:28:05.718 [main] ERROR Utiles.PedidoUtilesXML - PEDIDO PED011 - fecha: Fecha no válida (yyyy-MM-dd)
+2026-11-29 16:28:05.718 [main] ERROR Utiles.PedidoUtilesXML - PEDIDO PED012 - estado: Estado no permitido
+2026-11-29 16:28:05.718 [main] ERROR Utiles.PedidoUtilesXML - El id PED001 está repetido.
+2026-11-29 16:28:05.718 [main] ERROR Utiles.PedidoUtilesXML - PEDIDO PED013 - linea: El pedido debe tener al menos una línea
+2026-11-29 16:28:05.718 [main] ERROR Utiles.PedidoUtilesXML - PEDIDO PED014 - cantidad: La cantidad debe ser mayor que 0
+2026-11-29 16:28:05.718 [main] ERROR Utiles.PedidoUtilesXML - PEDIDO PED015 - cantidad: Valor entero no válido
+2026-11-29 16:28:05.718 [main] ERROR Utiles.PedidoUtilesXML - PEDIDO PED016 - fecha: La fecha no puede ser posterior a hoy
+2026-11-29 16:28:05.719 [main] INFO  Utiles.PedidoUtilesXML - Pedidos cargados: 10. Pedidos descartados: 8
+2026-11-29 16:28:53.493 [main] ERROR Utiles.ClienteUtilesXML - CLIENTE C06 - email: Formato de email no válido
+2026-11-29 16:28:53.495 [main] ERROR Utiles.ClienteUtilesXML - CLIENTE C07 - nombre: Campo obligatorio ausente
+2026-11-29 16:28:53.495 [main] ERROR Utiles.ClienteUtilesXML - CLIENTE C8 - id: Formato de id no válido (Cnn)
+2026-11-29 16:28:53.495 [main] ERROR Utiles.ClienteUtilesXML - el id C02 está repetido.
+2026-11-29 16:28:53.495 [main] ERROR Utiles.ClienteUtilesXML - CLIENTE C09 - ciudad: Campo obligatorio ausente
+2026-11-29 16:28:53.495 [main] INFO  Utiles.ClienteUtilesXML - Clientes cargados: 5. Clientes descartados: 5
+2026-11-29 16:28:53.498 [main] ERROR Utiles.ProductoUtilesXML - PRODUCTO P008 - precio: El precio debe ser mayor que 0
+2026-11-29 16:28:53.499 [main] ERROR Utiles.ProductoUtilesXML - PRODUCTO P009 - precio: Valor numérico no válido
+2026-11-29 16:28:53.499 [main] ERROR Utiles.ProductoUtilesXML - PRODUCTO P010 - stock: El stock no puede ser negativo
+2026-11-29 16:28:53.499 [main] ERROR Utiles.ProductoUtilesXML - PRODUCTO P011 - categoria: Categoría no permitida
+2026-11-29 16:28:53.499 [main] ERROR Utiles.ProductoUtilesXML - PRODUCTO X012 - codigo: Formato de código no válido (Pnnn)
+2026-11-29 16:28:53.499 [main] ERROR Utiles.ProductoUtilesXML - el id P004 está repetido.
+2026-11-29 16:28:53.500 [main] ERROR Utiles.ProductoUtilesXML - PRODUCTO P013 - precio: El precio admite como máximo 2 decimales
+2026-11-29 16:28:53.500 [main] ERROR Utiles.ProductoUtilesXML - PRODUCTO P014 - titulo: Campo obligatorio ausente
+2026-11-29 16:28:53.500 [main] INFO  Utiles.ProductoUtilesXML - Productos cargados: 7. Productos descartados: 8
+2026-11-29 16:28:53.504 [main] ERROR Utiles.PedidoUtilesXML - PEDIDO PED010 - fecha: Fecha no válida (yyyy-MM-dd)
+2026-11-29 16:28:53.504 [main] ERROR Utiles.PedidoUtilesXML - PEDIDO PED011 - fecha: Fecha no válida (yyyy-MM-dd)
+2026-11-29 16:28:53.504 [main] ERROR Utiles.PedidoUtilesXML - PEDIDO PED012 - estado: Estado no permitido
+2026-11-29 16:28:53.504 [main] ERROR Utiles.PedidoUtilesXML - El id PED001 está repetido.
+2026-11-29 16:28:53.504 [main] ERROR Utiles.PedidoUtilesXML - PEDIDO PED013 - linea: El pedido debe tener al menos una línea
+2026-11-29 16:28:53.505 [main] ERROR Utiles.PedidoUtilesXML - PEDIDO PED014 - cantidad: La cantidad debe ser mayor que 0
+2026-11-29 16:28:53.505 [main] ERROR Utiles.PedidoUtilesXML - PEDIDO PED015 - cantidad: Valor entero no válido
+2026-11-29 16:28:53.505 [main] ERROR Utiles.PedidoUtilesXML - PEDIDO PED016 - fecha: La fecha no puede ser posterior a hoy
+2026-11-29 16:28:53.505 [main] INFO  Utiles.PedidoUtilesXML - Pedidos cargados: 10. Pedidos descartados: 8
+2026-11-29 16:46:55.436 [main] ERROR Utiles.ClienteUtilesXML - CLIENTE C06 - email: Formato de email no válido
+2026-11-29 16:46:55.438 [main] ERROR Utiles.ClienteUtilesXML - CLIENTE C07 - nombre: Campo obligatorio ausente
+2026-11-29 16:46:55.438 [main] ERROR Utiles.ClienteUtilesXML - CLIENTE C8 - id: Formato de id no válido (Cnn)
+2026-11-29 16:46:55.438 [main] ERROR Utiles.ClienteUtilesXML - el id C02 está repetido.
+2026-11-29 16:46:55.438 [main] ERROR Utiles.ClienteUtilesXML - CLIENTE C09 - ciudad: Campo obligatorio ausente
+2026-11-29 16:46:55.438 [main] INFO  Utiles.ClienteUtilesXML - Clientes cargados: 5. Clientes descartados: 5
+2026-11-29 16:46:55.442 [main] ERROR Utiles.ProductoUtilesXML - PRODUCTO P008 - precio: El precio debe ser mayor que 0
+2026-11-29 16:46:55.442 [main] ERROR Utiles.ProductoUtilesXML - PRODUCTO P009 - precio: Valor numérico no válido
+2026-11-29 16:46:55.442 [main] ERROR Utiles.ProductoUtilesXML - PRODUCTO P010 - stock: El stock no puede ser negativo
+2026-11-29 16:46:55.442 [main] ERROR Utiles.ProductoUtilesXML - PRODUCTO P011 - categoria: Categoría no permitida
+2026-11-29 16:46:55.442 [main] ERROR Utiles.ProductoUtilesXML - PRODUCTO X012 - codigo: Formato de código no válido (Pnnn)
+2026-11-29 16:46:55.442 [main] ERROR Utiles.ProductoUtilesXML - el id P004 está repetido.
+2026-11-29 16:46:55.443 [main] ERROR Utiles.ProductoUtilesXML - PRODUCTO P013 - precio: El precio admite como máximo 2 decimales
+2026-11-29 16:46:55.443 [main] ERROR Utiles.ProductoUtilesXML - PRODUCTO P014 - titulo: Campo obligatorio ausente
+2026-11-29 16:46:55.443 [main] INFO  Utiles.ProductoUtilesXML - Productos cargados: 7. Productos descartados: 8
+2026-11-29 16:46:55.447 [main] ERROR Utiles.PedidoUtilesXML - PEDIDO PED010 - fecha: Fecha no válida (yyyy-MM-dd)
+2026-11-29 16:46:55.448 [main] ERROR Utiles.PedidoUtilesXML - PEDIDO PED011 - fecha: Fecha no válida (yyyy-MM-dd)
+2026-11-29 16:46:55.448 [main] ERROR Utiles.PedidoUtilesXML - PEDIDO PED012 - estado: Estado no permitido
+2026-11-29 16:46:55.448 [main] ERROR Utiles.PedidoUtilesXML - El id PED001 está repetido.
+2026-11-29 16:46:55.448 [main] ERROR Utiles.PedidoUtilesXML - PEDIDO PED013 - linea: El pedido debe tener al menos una línea
+2026-11-29 16:46:55.448 [main] ERROR Utiles.PedidoUtilesXML - PEDIDO PED014 - cantidad: La cantidad debe ser mayor que 0
+2026-11-29 16:46:55.448 [main] ERROR Utiles.PedidoUtilesXML - PEDIDO PED015 - cantidad: Valor entero no válido
+2026-11-29 16:46:55.448 [main] ERROR Utiles.PedidoUtilesXML - PEDIDO PED016 - fecha: La fecha no puede ser posterior a hoy
+2026-11-29 16:46:55.448 [main] INFO  Utiles.PedidoUtilesXML - Pedidos cargados: 10. Pedidos descartados: 8
+2026-11-29 16:49:18.376 [main] ERROR Utiles.ClienteUtilesXML - CLIENTE C06 - email: Formato de email no válido
+2026-11-29 16:49:18.377 [main] ERROR Utiles.ClienteUtilesXML - CLIENTE C07 - nombre: Campo obligatorio ausente
+2026-11-29 16:49:18.377 [main] ERROR Utiles.ClienteUtilesXML - CLIENTE C8 - id: Formato de id no válido (Cnn)
+2026-11-29 16:49:18.378 [main] ERROR Utiles.ClienteUtilesXML - el id C02 está repetido.
+2026-11-29 16:49:18.378 [main] ERROR Utiles.ClienteUtilesXML - CLIENTE C09 - ciudad: Campo obligatorio ausente
+2026-11-29 16:49:18.378 [main] INFO  Utiles.ClienteUtilesXML - Clientes cargados: 5. Clientes descartados: 5
+2026-11-29 16:49:18.381 [main] ERROR Utiles.ProductoUtilesXML - PRODUCTO P008 - precio: El precio debe ser mayor que 0
+2026-11-29 16:49:18.381 [main] ERROR Utiles.ProductoUtilesXML - PRODUCTO P009 - precio: Valor numérico no válido
+2026-11-29 16:49:18.381 [main] ERROR Utiles.ProductoUtilesXML - PRODUCTO P010 - stock: El stock no puede ser negativo
+2026-11-29 16:49:18.381 [main] ERROR Utiles.ProductoUtilesXML - PRODUCTO P011 - categoria: Categoría no permitida
+2026-11-29 16:49:18.381 [main] ERROR Utiles.ProductoUtilesXML - PRODUCTO X012 - codigo: Formato de código no válido (Pnnn)
+2026-11-29 16:49:18.381 [main] ERROR Utiles.ProductoUtilesXML - el id P004 está repetido.
+2026-11-29 16:49:18.382 [main] ERROR Utiles.ProductoUtilesXML - PRODUCTO P013 - precio: El precio admite como máximo 2 decimales
+2026-11-29 16:49:18.382 [main] ERROR Utiles.ProductoUtilesXML - PRODUCTO P014 - titulo: Campo obligatorio ausente
+2026-11-29 16:49:18.382 [main] INFO  Utiles.ProductoUtilesXML - Productos cargados: 7. Productos descartados: 8
+2026-11-29 16:49:18.386 [main] ERROR Utiles.PedidoUtilesXML - PEDIDO PED010 - fecha: Fecha no válida (yyyy-MM-dd)
+2026-11-29 16:49:18.386 [main] ERROR Utiles.PedidoUtilesXML - PEDIDO PED011 - fecha: Fecha no válida (yyyy-MM-dd)
+2026-11-29 16:49:18.387 [main] ERROR Utiles.PedidoUtilesXML - PEDIDO PED012 - estado: Estado no permitido
+2026-11-29 16:49:18.387 [main] ERROR Utiles.PedidoUtilesXML - El id PED001 está repetido.
+2026-11-29 16:49:18.387 [main] ERROR Utiles.PedidoUtilesXML - PEDIDO PED013 - linea: El pedido debe tener al menos una línea
+2026-11-29 16:49:18.387 [main] ERROR Utiles.PedidoUtilesXML - PEDIDO PED014 - cantidad: La cantidad debe ser mayor que 0
+2026-11-29 16:49:18.387 [main] ERROR Utiles.PedidoUtilesXML - PEDIDO PED015 - cantidad: Valor entero no válido
+2026-11-29 16:49:18.387 [main] ERROR Utiles.PedidoUtilesXML - PEDIDO PED016 - fecha: La fecha no puede ser posterior a hoy
+2026-11-29 16:49:18.387 [main] INFO  Utiles.PedidoUtilesXML - Pedidos cargados: 10. Pedidos descartados: 8
+2026-11-29 16:49:50.008 [main] ERROR Utiles.ClienteUtilesXML - CLIENTE C06 - email: Formato de email no válido
+2026-11-29 16:49:50.009 [main] ERROR Utiles.ClienteUtilesXML - CLIENTE C07 - nombre: Campo obligatorio ausente
+2026-11-29 16:49:50.009 [main] ERROR Utiles.ClienteUtilesXML - CLIENTE C8 - id: Formato de id no válido (Cnn)
+2026-11-29 16:49:50.009 [main] ERROR Utiles.ClienteUtilesXML - el id C02 está repetido.
+2026-11-29 16:49:50.009 [main] ERROR Utiles.ClienteUtilesXML - CLIENTE C09 - ciudad: Campo obligatorio ausente
+2026-11-29 16:49:50.010 [main] INFO  Utiles.ClienteUtilesXML - Clientes cargados: 5. Clientes descartados: 5
+2026-11-29 16:49:50.013 [main] ERROR Utiles.ProductoUtilesXML - PRODUCTO P008 - precio: El precio debe ser mayor que 0
+2026-11-29 16:49:50.013 [main] ERROR Utiles.ProductoUtilesXML - PRODUCTO P009 - precio: Valor numérico no válido
+2026-11-29 16:49:50.014 [main] ERROR Utiles.ProductoUtilesXML - PRODUCTO P010 - stock: El stock no puede ser negativo
+2026-11-29 16:49:50.014 [main] ERROR Utiles.ProductoUtilesXML - PRODUCTO P011 - categoria: Categoría no permitida
+2026-11-29 16:49:50.014 [main] ERROR Utiles.ProductoUtilesXML - PRODUCTO X012 - codigo: Formato de código no válido (Pnnn)
+2026-11-29 16:49:50.014 [main] ERROR Utiles.ProductoUtilesXML - el id P004 está repetido.
+2026-11-29 16:49:50.014 [main] ERROR Utiles.ProductoUtilesXML - PRODUCTO P013 - precio: El precio admite como máximo 2 decimales
+2026-11-29 16:49:50.015 [main] ERROR Utiles.ProductoUtilesXML - PRODUCTO P014 - titulo: Campo obligatorio ausente
+2026-11-29 16:49:50.015 [main] INFO  Utiles.ProductoUtilesXML - Productos cargados: 7. Productos descartados: 8
+2026-11-29 16:49:50.019 [main] ERROR Utiles.PedidoUtilesXML - PEDIDO PED010 - fecha: Fecha no válida (yyyy-MM-dd)
+2026-11-29 16:49:50.019 [main] ERROR Utiles.PedidoUtilesXML - PEDIDO PED011 - fecha: Fecha no válida (yyyy-MM-dd)
+2026-11-29 16:49:50.019 [main] ERROR Utiles.PedidoUtilesXML - PEDIDO PED012 - estado: Estado no permitido
+2026-11-29 16:49:50.019 [main] ERROR Utiles.PedidoUtilesXML - El id PED001 está repetido.
+2026-11-29 16:49:50.019 [main] ERROR Utiles.PedidoUtilesXML - PEDIDO PED013 - linea: El pedido debe tener al menos una línea
+2026-11-29 16:49:50.020 [main] ERROR Utiles.PedidoUtilesXML - PEDIDO PED014 - cantidad: La cantidad debe ser mayor que 0
+2026-11-29 16:49:50.020 [main] ERROR Utiles.PedidoUtilesXML - PEDIDO PED015 - cantidad: Valor entero no válido
+2026-11-29 16:49:50.020 [main] ERROR Utiles.PedidoUtilesXML - PEDIDO PED016 - fecha: La fecha no puede ser posterior a hoy
+2026-11-29 16:49:50.020 [main] INFO  Utiles.PedidoUtilesXML - Pedidos cargados: 10. Pedidos descartados: 8
+2026-11-29 16:50:35.615 [main] ERROR Utiles.ClienteUtilesXML - CLIENTE C06 - email: Formato de email no válido
+2026-11-29 16:50:35.617 [main] ERROR Utiles.ClienteUtilesXML - CLIENTE C07 - nombre: Campo obligatorio ausente
+2026-11-29 16:50:35.617 [main] ERROR Utiles.ClienteUtilesXML - CLIENTE C8 - id: Formato de id no válido (Cnn)
+2026-11-29 16:50:35.617 [main] ERROR Utiles.ClienteUtilesXML - el id C02 está repetido.
+2026-11-29 16:50:35.617 [main] ERROR Utiles.ClienteUtilesXML - CLIENTE C09 - ciudad: Campo obligatorio ausente
+2026-11-29 16:50:35.617 [main] INFO  Utiles.ClienteUtilesXML - Clientes cargados: 5. Clientes descartados: 5
+2026-11-29 16:50:35.621 [main] ERROR Utiles.ProductoUtilesXML - PRODUCTO P008 - precio: El precio debe ser mayor que 0
+2026-11-29 16:50:35.621 [main] ERROR Utiles.ProductoUtilesXML - PRODUCTO P009 - precio: Valor numérico no válido
+2026-11-29 16:50:35.621 [main] ERROR Utiles.ProductoUtilesXML - PRODUCTO P010 - stock: El stock no puede ser negativo
+2026-11-29 16:50:35.622 [main] ERROR Utiles.ProductoUtilesXML - PRODUCTO P011 - categoria: Categoría no permitida
+2026-11-29 16:50:35.622 [main] ERROR Utiles.ProductoUtilesXML - PRODUCTO X012 - codigo: Formato de código no válido (Pnnn)
+2026-11-29 16:50:35.622 [main] ERROR Utiles.ProductoUtilesXML - el id P004 está repetido.
+2026-11-29 16:50:35.622 [main] ERROR Utiles.ProductoUtilesXML - PRODUCTO P013 - precio: El precio admite como máximo 2 decimales
+2026-11-29 16:50:35.622 [main] ERROR Utiles.ProductoUtilesXML - PRODUCTO P014 - titulo: Campo obligatorio ausente
+2026-11-29 16:50:35.622 [main] INFO  Utiles.ProductoUtilesXML - Productos cargados: 7. Productos descartados: 8
+2026-11-29 16:50:35.626 [main] ERROR Utiles.PedidoUtilesXML - PEDIDO PED010 - fecha: Fecha no válida (yyyy-MM-dd)
+2026-11-29 16:50:35.626 [main] ERROR Utiles.PedidoUtilesXML - PEDIDO PED011 - fecha: Fecha no válida (yyyy-MM-dd)
+2026-11-29 16:50:35.626 [main] ERROR Utiles.PedidoUtilesXML - PEDIDO PED012 - estado: Estado no permitido
+2026-11-29 16:50:35.627 [main] ERROR Utiles.PedidoUtilesXML - El id PED001 está repetido.
+2026-11-29 16:50:35.627 [main] ERROR Utiles.PedidoUtilesXML - PEDIDO PED013 - linea: El pedido debe tener al menos una línea
+2026-11-29 16:50:35.627 [main] ERROR Utiles.PedidoUtilesXML - PEDIDO PED014 - cantidad: La cantidad debe ser mayor que 0
+2026-11-29 16:50:35.627 [main] ERROR Utiles.PedidoUtilesXML - PEDIDO PED015 - cantidad: Valor entero no válido
+2026-11-29 16:50:35.627 [main] ERROR Utiles.PedidoUtilesXML - PEDIDO PED016 - fecha: La fecha no puede ser posterior a hoy
+2026-11-29 16:50:35.627 [main] INFO  Utiles.PedidoUtilesXML - Pedidos cargados: 10. Pedidos descartados: 8
+2026-11-29 16:51:08.408 [main] ERROR Utiles.ClienteUtilesXML - CLIENTE C06 - email: Formato de email no válido
+2026-11-29 16:51:08.410 [main] ERROR Utiles.ClienteUtilesXML - CLIENTE C07 - nombre: Campo obligatorio ausente
+2026-11-29 16:51:08.410 [main] ERROR Utiles.ClienteUtilesXML - CLIENTE C8 - id: Formato de id no válido (Cnn)
+2026-11-29 16:51:08.410 [main] ERROR Utiles.ClienteUtilesXML - el id C02 está repetido.
+2026-11-29 16:51:08.410 [main] ERROR Utiles.ClienteUtilesXML - CLIENTE C09 - ciudad: Campo obligatorio ausente
+2026-11-29 16:51:08.410 [main] INFO  Utiles.ClienteUtilesXML - Clientes cargados: 5. Clientes descartados: 5
+2026-11-29 16:51:08.413 [main] ERROR Utiles.ProductoUtilesXML - PRODUCTO P008 - precio: El precio debe ser mayor que 0
+2026-11-29 16:51:08.413 [main] ERROR Utiles.ProductoUtilesXML - PRODUCTO P009 - precio: Valor numérico no válido
+2026-11-29 16:51:08.414 [main] ERROR Utiles.ProductoUtilesXML - PRODUCTO P010 - stock: El stock no puede ser negativo
+2026-11-29 16:51:08.414 [main] ERROR Utiles.ProductoUtilesXML - PRODUCTO P011 - categoria: Categoría no permitida
+2026-11-29 16:51:08.414 [main] ERROR Utiles.ProductoUtilesXML - PRODUCTO X012 - codigo: Formato de código no válido (Pnnn)
+2026-11-29 16:51:08.414 [main] ERROR Utiles.ProductoUtilesXML - el id P004 está repetido.
+2026-11-29 16:51:08.414 [main] ERROR Utiles.ProductoUtilesXML - PRODUCTO P013 - precio: El precio admite como máximo 2 decimales
+2026-11-29 16:51:08.414 [main] ERROR Utiles.ProductoUtilesXML - PRODUCTO P014 - titulo: Campo obligatorio ausente
+2026-11-29 16:51:08.415 [main] INFO  Utiles.ProductoUtilesXML - Productos cargados: 7. Productos descartados: 8
+2026-11-29 16:51:08.419 [main] ERROR Utiles.PedidoUtilesXML - PEDIDO PED010 - fecha: Fecha no válida (yyyy-MM-dd)
+2026-11-29 16:51:08.419 [main] ERROR Utiles.PedidoUtilesXML - PEDIDO PED011 - fecha: Fecha no válida (yyyy-MM-dd)
+2026-11-29 16:51:08.419 [main] ERROR Utiles.PedidoUtilesXML - PEDIDO PED012 - estado: Estado no permitido
+2026-11-29 16:51:08.419 [main] ERROR Utiles.PedidoUtilesXML - El id PED001 está repetido.
+2026-11-29 16:51:08.420 [main] ERROR Utiles.PedidoUtilesXML - PEDIDO PED013 - linea: El pedido debe tener al menos una línea
+2026-11-29 16:51:08.420 [main] ERROR Utiles.PedidoUtilesXML - PEDIDO PED014 - cantidad: La cantidad debe ser mayor que 0
+2026-11-29 16:51:08.420 [main] ERROR Utiles.PedidoUtilesXML - PEDIDO PED015 - cantidad: Valor entero no válido
+2026-11-29 16:51:08.420 [main] ERROR Utiles.PedidoUtilesXML - PEDIDO PED016 - fecha: La fecha no puede ser posterior a hoy
+2026-11-29 16:51:08.420 [main] INFO  Utiles.PedidoUtilesXML - Pedidos cargados: 10. Pedidos descartados: 8
+2026-11-29 16:51:29.709 [main] ERROR Utiles.ClienteUtilesXML - CLIENTE C06 - email: Formato de email no válido
+2026-11-29 16:51:29.711 [main] ERROR Utiles.ClienteUtilesXML - CLIENTE C07 - nombre: Campo obligatorio ausente
+2026-11-29 16:51:29.711 [main] ERROR Utiles.ClienteUtilesXML - CLIENTE C8 - id: Formato de id no válido (Cnn)
+2026-11-29 16:51:29.711 [main] ERROR Utiles.ClienteUtilesXML - el id C02 está repetido.
+2026-11-29 16:51:29.711 [main] ERROR Utiles.ClienteUtilesXML - CLIENTE C09 - ciudad: Campo obligatorio ausente
+2026-11-29 16:51:29.711 [main] INFO  Utiles.ClienteUtilesXML - Clientes cargados: 5. Clientes descartados: 5
+2026-11-29 16:51:29.716 [main] ERROR Utiles.ProductoUtilesXML - PRODUCTO P008 - precio: El precio debe ser mayor que 0
+2026-11-29 16:51:29.716 [main] ERROR Utiles.ProductoUtilesXML - PRODUCTO P009 - precio: Valor numérico no válido
+2026-11-29 16:51:29.716 [main] ERROR Utiles.ProductoUtilesXML - PRODUCTO P010 - stock: El stock no puede ser negativo
+2026-11-29 16:51:29.717 [main] ERROR Utiles.ProductoUtilesXML - PRODUCTO P011 - categoria: Categoría no permitida
+2026-11-29 16:51:29.717 [main] ERROR Utiles.ProductoUtilesXML - PRODUCTO X012 - codigo: Formato de código no válido (Pnnn)
+2026-11-29 16:51:29.717 [main] ERROR Utiles.ProductoUtilesXML - el id P004 está repetido.
+2026-11-29 16:51:29.717 [main] ERROR Utiles.ProductoUtilesXML - PRODUCTO P013 - precio: El precio admite como máximo 2 decimales
+2026-11-29 16:51:29.717 [main] ERROR Utiles.ProductoUtilesXML - PRODUCTO P014 - titulo: Campo obligatorio ausente
+2026-11-29 16:51:29.717 [main] INFO  Utiles.ProductoUtilesXML - Productos cargados: 7. Productos descartados: 8
+2026-11-29 16:51:29.722 [main] ERROR Utiles.PedidoUtilesXML - PEDIDO PED010 - fecha: Fecha no válida (yyyy-MM-dd)
+2026-11-29 16:51:29.722 [main] ERROR Utiles.PedidoUtilesXML - PEDIDO PED011 - fecha: Fecha no válida (yyyy-MM-dd)
+2026-11-29 16:51:29.722 [main] ERROR Utiles.PedidoUtilesXML - PEDIDO PED012 - estado: Estado no permitido
+2026-11-29 16:51:29.722 [main] ERROR Utiles.PedidoUtilesXML - El id PED001 está repetido.
+2026-11-29 16:51:29.723 [main] ERROR Utiles.PedidoUtilesXML - PEDIDO PED013 - linea: El pedido debe tener al menos una línea
+2026-11-29 16:51:29.723 [main] ERROR Utiles.PedidoUtilesXML - PEDIDO PED014 - cantidad: La cantidad debe ser mayor que 0
+2026-11-29 16:51:29.723 [main] ERROR Utiles.PedidoUtilesXML - PEDIDO PED015 - cantidad: Valor entero no válido
+2026-11-29 16:51:29.723 [main] ERROR Utiles.PedidoUtilesXML - PEDIDO PED016 - fecha: La fecha no puede ser posterior a hoy
+2026-11-29 16:51:29.723 [main] INFO  Utiles.PedidoUtilesXML - Pedidos cargados: 10. Pedidos descartados: 8
+2026-11-29 18:13:25.508 [main] ERROR Utiles.ClienteUtilesXML - CLIENTE C06 - email: Formato de email no válido
+2026-11-29 18:13:25.510 [main] ERROR Utiles.ClienteUtilesXML - CLIENTE C07 - nombre: Campo obligatorio ausente
+2026-11-29 18:13:25.510 [main] ERROR Utiles.ClienteUtilesXML - CLIENTE C8 - id: Formato de id no válido (Cnn)
+2026-11-29 18:13:25.510 [main] ERROR Utiles.ClienteUtilesXML - el id C02 está repetido.
+2026-11-29 18:13:25.510 [main] ERROR Utiles.ClienteUtilesXML - CLIENTE C09 - ciudad: Campo obligatorio ausente
+2026-11-29 18:13:25.510 [main] INFO  Utiles.ClienteUtilesXML - Clientes cargados: 5. Clientes descartados: 5
+2026-11-29 18:13:25.514 [main] ERROR Utiles.ProductoUtilesXML - PRODUCTO P008 - precio: El precio debe ser mayor que 0
+2026-11-29 18:13:25.514 [main] ERROR Utiles.ProductoUtilesXML - PRODUCTO P009 - precio: Valor numérico no válido
+2026-11-29 18:13:25.514 [main] ERROR Utiles.ProductoUtilesXML - PRODUCTO P010 - stock: El stock no puede ser negativo
+2026-11-29 18:13:25.514 [main] ERROR Utiles.ProductoUtilesXML - PRODUCTO P011 - categoria: Categoría no permitida
+2026-11-29 18:13:25.514 [main] ERROR Utiles.ProductoUtilesXML - PRODUCTO X012 - codigo: Formato de código no válido (Pnnn)
+2026-11-29 18:13:25.514 [main] ERROR Utiles.ProductoUtilesXML - el id P004 está repetido.
+2026-11-29 18:13:25.515 [main] ERROR Utiles.ProductoUtilesXML - PRODUCTO P013 - precio: El precio admite como máximo 2 decimales
+2026-11-29 18:13:25.515 [main] ERROR Utiles.ProductoUtilesXML - PRODUCTO P014 - titulo: Campo obligatorio ausente
+2026-11-29 18:13:25.515 [main] INFO  Utiles.ProductoUtilesXML - Productos cargados: 7. Productos descartados: 8
+2026-11-29 18:13:25.519 [main] ERROR Utiles.PedidoUtilesXML - PEDIDO PED010 - fecha: Fecha no válida (yyyy-MM-dd)
+2026-11-29 18:13:25.519 [main] ERROR Utiles.PedidoUtilesXML - PEDIDO PED011 - fecha: Fecha no válida (yyyy-MM-dd)
+2026-11-29 18:13:25.520 [main] ERROR Utiles.PedidoUtilesXML - PEDIDO PED012 - estado: Estado no permitido
+2026-11-29 18:13:25.520 [main] ERROR Utiles.PedidoUtilesXML - El id PED001 está repetido.
+2026-11-29 18:13:25.520 [main] ERROR Utiles.PedidoUtilesXML - PEDIDO PED013 - linea: El pedido debe tener al menos una línea
+2026-11-29 18:13:25.520 [main] ERROR Utiles.PedidoUtilesXML - PEDIDO PED014 - cantidad: La cantidad debe ser mayor que 0
+2026-11-29 18:13:25.520 [main] ERROR Utiles.PedidoUtilesXML - PEDIDO PED015 - cantidad: Valor entero no válido
+2026-11-29 18:13:25.520 [main] ERROR Utiles.PedidoUtilesXML - PEDIDO PED016 - fecha: La fecha no puede ser posterior a hoy
+2026-11-29 18:13:25.521 [main] INFO  Utiles.PedidoUtilesXML - Pedidos cargados: 10. Pedidos descartados: 8

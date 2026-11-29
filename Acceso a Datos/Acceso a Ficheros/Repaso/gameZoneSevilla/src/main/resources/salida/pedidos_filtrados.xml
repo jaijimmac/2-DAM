@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<pedidos desde="2026-10-01" estado="ENTREGADO" hasta="2026-10-31" total="3">
+    <pedido cliente="C01" fecha="2026-10-02" id="PED001">
+        <linea cantidad="1" producto="P001"/>
+        <linea cantidad="2" producto="P004"/>
+    </pedido>
+    <pedido cliente="C02" fecha="2026-10-05" id="PED002">
+        <linea cantidad="1" producto="P002"/>
+    </pedido>
+    <pedido cliente="C05" fecha="2026-10-28" id="PED006">
+        <linea cantidad="1" producto="P004"/>
+        <linea cantidad="1" producto="P007"/>
+    </pedido>
+</pedidos>
