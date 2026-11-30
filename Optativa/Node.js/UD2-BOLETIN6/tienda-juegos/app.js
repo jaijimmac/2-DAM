@@ -1,6 +1,13 @@
+require("dotenv").config();
 const express = require("express");
+const mongoose = require("mongoose");
 const app = express();
-const PORT = 3000;
+const PORT = process.env.PORT || 3000;
+
+mongoose
+  .connect(process.env.MONGODB_URI)
+  .then(() => console.log("Base de datos conectada"))
+  .catch((err) => console.log("Error BD:", err.message));
 
 app.set("view engine", "ejs");
 app.set("views", __dirname + "/views");

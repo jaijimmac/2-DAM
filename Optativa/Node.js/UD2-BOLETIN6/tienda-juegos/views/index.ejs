@@ -1,2 +1,11 @@
 <%- include('partials/cabecera') %>
 <h1 class="m-5">Inicio</h1>
+<div class="px-5">
+  <p>Bienvenido a GameZone, tu panel de videojuegos y plataformas.</p>
+  <ul class="list-group" style="max-width: 400px">
+    <li class="list-group-item">Juegos en el catálogo: <%= totalJuegos %></li>
+    <li class="list-group-item">Plataformas: <%= totalPlataformas %></li>
+    <li class="list-group-item">Juegos de Switch: <%= juegosSwitch %></li>
+  </ul>
+</div>
+<%- include('partials/pie') %>

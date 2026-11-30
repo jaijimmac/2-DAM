@@ -3,6 +3,7 @@
         <%= titulo %>
     </h1>
     <div class="p-4">
+        <p>Total: <%= juegos.length %> juegos</p>
         <% if (juegos.length> 0) { %>
             <table class="table">
                 <thead class="table-dark">
@@ -33,7 +34,7 @@
                 </tbody>
             </table>
             <% } else { %>
-                <div class="alert alert-info">No hay juegos todavía.</div>
+                <div class="alert alert-info">No hay juegos en el catálogo.</div>
                 <% } %>
 
     </div>
