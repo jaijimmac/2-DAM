@@ -7,8 +7,7 @@ public class Cocinero implements Runnable{
 	Semaphore plato;
 	Semaphore clientes;
 	
-	
-	public Cocinero(Semaphore plato, Semaphore cilientes) {
+	public Cocinero(Semaphore plato, Semaphore clientes) {
 		this.plato = plato;
 		this.clientes = clientes;
 	}
