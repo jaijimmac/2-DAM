@@ -126,7 +126,31 @@ fun MeteoLocalApp(){
         }
     }
 
-    val scope = rememberCoroutineScope()
+    val scope = rememberCoroutineScope();
+
+    suspend fun obtenerResultadoPorCoordenadas(
+        latitud: Double,
+        longitud: Double,
+        nombre: String,
+        pais: String?
+    ): ResultadoMeteo {
+        val meteo = MeteoCliente.OpenMeteoClient.meteoApi
+            .obtenerTiempoActual(
+                latitud = latitud,
+                longitud = longitud
+            )
+        return ResultadoMeteo(
+            localidad = nombre,
+            pais = pais,
+            temperatura = meteo.current.temperature_2m,
+            sensacion = meteo.current.apparent_temperature,
+            humedad = meteo.current.relative_humidity_2m,
+            codigo = meteo.current.weather_code,
+            viento = meteo.current.wind_speed_10m,
+            latitud = latitud,
+            longitud = longitud
+        )
+    }
 
     val onConsultar: () -> Unit = {
         val texto = localidad.trim()
@@ -150,17 +174,13 @@ fun MeteoLocalApp(){
                                 latitud = lugar.latitude,
                                 longitud = lugar.longitude
                             )
-                        resultado = ResultadoMeteo(
-                            localidad = lugar.name,
-                            pais = lugar.country,
-                            temperatura = meteo.current.temperature_2m,
-                            sensacion = meteo.current.apparent_temperature,
-                            humedad = meteo.current.relative_humidity_2m,
-                            codigo = meteo.current.weather_code,
-                            viento = meteo.current.wind_speed_10m,
+                        resultado = obtenerResultadoPorCoordenadas(
                             latitud = lugar.latitude,
-                            longitud = lugar.longitude
+                            longitud = lugar.longitude,
+                            nombre = lugar.name,
+                            pais = lugar.country
                         )
+
                     }
                 } catch (e: IOException) {
                     error = "No se ha podido conectar con Internet."
@@ -265,8 +285,46 @@ fun MeteoLocalApp(){
             }
 
             composable("favoritos") {
-                FavoritosScreen(favoritos);
+                FavoritosScreen(
+                    favoritos = favoritos,
+                    onActualizarFavorito = { favorito ->
+                        scope.launch {
+                            localidadDao.actualizar(favorito)
+                        }
+                    },
+                    onEliminarFavorito = { favorito ->
+                        scope.launch {
+                            localidadDao.eliminar(favorito)
+                        }
+                    },
+                    onConsultarFavorito = { favorito ->
+                        localidad = favorito.nombre
+                        cargando = true
+                        error = null
+                        resultado = null
+                        navController.navigate("consulta")
+                        scope.launch {
+                            try {
+                                resultado = obtenerResultadoPorCoordenadas(
+                                    latitud = favorito.latitud,
+                                    longitud = favorito.longitud,
+                                    nombre = favorito.nombre,
+                                    pais = null
+                                )
+                            } catch (e: java.io.IOException) {
+                                error = "No se ha podido conectar con Internet."
+                            } catch (e: retrofit2.HttpException) {
+                                error = "El servidor ha devuelto un error HTTP."
+                            } catch (e: Exception) {
+                                error = "Se ha producido un error inesperado."
+                            } finally {
+                                cargando = false
+                            }
+                        }
+                    }
+                )
             }
+
 
             composable("configuracion") {
                 ConfiguracionScreen(
