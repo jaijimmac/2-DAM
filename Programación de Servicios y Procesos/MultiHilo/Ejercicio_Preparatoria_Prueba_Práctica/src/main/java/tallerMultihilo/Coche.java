@@ -16,13 +16,11 @@ public class Coche implements Runnable{
 	@Override
 	public void run() {
 		 String nombre = Thread.currentThread().getName();
-		 
 		 try {
-			 colaCoches.release(1);
 			 System.out.println("El coche " + nombre + " esta en cola.");
 			 mecanico.acquire();
 			 System.out.println("El coche " + nombre + " sale del taller.");
-			 
+			 colaCoches.release();
 		} catch (InterruptedException e) {
 			Thread.currentThread().interrupt();
 		}

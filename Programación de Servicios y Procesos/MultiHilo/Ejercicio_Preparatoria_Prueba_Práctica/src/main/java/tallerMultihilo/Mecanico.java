@@ -20,21 +20,15 @@ public class Mecanico implements Runnable {
 	
 	@Override
 	public void run() {
-		boolean hayCoches = true;
 		System.out.println(nombre + " empieza a trabajar.");
 		try {
-			while(true) {
-				if(!Thread.currentThread().isInterrupted()) {
-					
-						// Si hago un relase en la cola entra en bucle cuando no hay coches.
-						//colaCoches.release(1);
-						colaCoches.acquire(1);
-						Thread.sleep(1);
-						System.out.println(nombre + " está reparando un coche.");
-						Thread.sleep(500);
-						System.out.println(nombre + " acabó de reparar.");
-						mecanico.release(1);
-				} 
+			while(!Thread.currentThread().isInterrupted()) {
+				colaCoches.acquire();
+				Thread.sleep(1);
+				System.out.println(nombre + " está reparando un coche.");
+				Thread.sleep(duracion);
+				System.out.println(nombre + " acabó de reparar.");
+				mecanico.release();		
 			} 
 			
 		} catch (InterruptedException e) {

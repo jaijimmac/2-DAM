@@ -7,11 +7,9 @@ import java.util.concurrent.Semaphore;
 public class Taller {
 	public static void main(String[] args) {
 		Semaphore colaCoches = new Semaphore(0);
-		Semaphore mecanico = new Semaphore(0);
+		Semaphore mecanico = new Semaphore(2);
 		
 		long inicio = System.currentTimeMillis();
-		
-		List<Thread> listadoCoches = new ArrayList<Thread>();
 		
 		Thread m1 = new Thread(new Mecanico(colaCoches, mecanico, "Pedro", 5));
 		Thread m2 = new Thread(new Mecanico(colaCoches, mecanico, "Juan", 8));
@@ -33,13 +31,17 @@ public class Taller {
 			}               
 		}
 		
+		m1.interrupt();
+		m2.interrupt();
+		
 		try {
 			m1.join();
 			m2.join();
+			
 		} catch (InterruptedException e) {
 			e.printStackTrace();
 		}
-
+		
 		long fin = System.currentTimeMillis();
 		System.out.println("Tiempo total: " + (fin - inicio) / 1000.0 + " segundos");
 		
