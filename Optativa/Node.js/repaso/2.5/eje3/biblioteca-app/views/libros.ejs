@@ -1,0 +1,52 @@
+<%- include('partials/cabecera') %>
+
+    <body>
+        <header>
+            <h1>Libros</h1>
+        </header>
+        <nav>
+            <a href="/">Inicio</a>
+            <a href="/horario">Horario</a>
+            <a href="/libros">Libros</a>
+            <a href="/libros/disponibles">Libros Disponibles</a>
+        </nav>
+        <main>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Título</th>
+                        <th>Autor</th>
+                        <th>Año</th>
+                        <th>Disponible</th>
+                    </tr>
+                </thead>
+                <tbody>
+                <tbody>
+                    <% if (libros && libros.length> 0) { %>
+                        <% libros.forEach(l=> { %>
+                            <tr>
+                                <td>
+                                    <%= l.titulo %>
+                                </td>
+                                <td>
+                                    <%= l.autor %>
+                                        <%= (l.anio < 2000) ? '(Clasico)' : '' %>
+                                </td>
+                                <td>
+                                    <%= l.anio %>
+                                </td>
+                                <td>
+                                    <%= l.disponible ? 'Disponible' : 'Prestado' %>
+                                </td>
+                            </tr>
+                            <% }) %>
+                                <% } else { %>
+                                    <tr>
+                                        <td colspan="2">No hay libros disponibles.</td>
+                                    </tr>
+                                    <% } %>
+                </tbody>
+            </table>
+        </main>
+        <%- include('./partials/pie.ejs') %>
+    </body>

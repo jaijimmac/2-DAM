@@ -1,0 +1,39 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  font-family: Arial, sans-serif;
+}
+
+header {
+  width: 100%;
+  padding: 20px;
+  background-color: rgb(97, 176, 246);
+}
+
+nav {
+  width: 100%;
+  padding: 20px;
+  background-color: rgb(137, 194, 244);
+}
+
+main {
+  flex: 1;
+  padding: 20px;
+}
+
+footer {
+  width: 100%;
+  padding: 20px;
+  background-color: rgb(137, 194, 244);
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}

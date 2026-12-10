@@ -1,0 +1,44 @@
+<%- include('./partials/cabecera.ejs') %>
+
+    <body>
+        <header>
+            <h1>Horarios</h1>
+        </header>
+        <nav>
+            <a href="/">Inicio</a>
+            <a href="/horario">Horario</a>
+            <a href="/libros">Libros</a>
+            <a href="/libros/disponibles">Libros Disponibles</a>
+        </nav>
+        <main>
+            <table>
+                <caption>Horario</caption>
+                <thead>
+                    <tr>
+                        <th>Día</th>
+                        <th>Horas</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+                    <% if (listadoHorarios && listadoHorarios.length> 0) { %>
+                        <% listadoHorarios.forEach(h=> { %>
+                            <tr>
+                                <td>
+                                    <%= h.dia %>
+                                </td>
+                                <td>
+                                    <%= h.horario %>
+                                </td>
+                            </tr>
+                            <% }) %>
+                                <% } else { %>
+                                    <tr>
+                                        <td colspan="2">No hay horarios disponibles.</td>
+                                    </tr>
+                                    <% } %>
+                </tbody>
+            </table>
+        </main>
+        <%- include('./partials/pie.ejs') %>
+    </body>
