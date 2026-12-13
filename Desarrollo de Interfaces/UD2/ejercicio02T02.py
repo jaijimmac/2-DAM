@@ -8,18 +8,14 @@ class Ventana(QMainWindow):
     def __init__(self):
         super().__init__()
 
-        # Configuración de la ventana (estado inicial: desactivado)
         self.setWindowTitle("Modo mantenimiento: DESACTIVADO")
         self.resize(400, 200)
 
-        # Botón conmutable: alterna entre marcado y desmarcado
         self.boton = QPushButton("Activar modo mantenimiento")
         self.boton.setCheckable(True)
         self.setCentralWidget(self.boton)
 
-        # clicked -> registra en consola las activaciones del usuario
         self.boton.clicked.connect(self.registrar_activacion)
-        # toggled -> actualiza la interfaz con cualquier cambio de estado
         self.boton.toggled.connect(self.actualizar_estado)
 
     @Slot(bool)
@@ -42,8 +38,4 @@ if __name__ == "__main__":
 
     ventana = Ventana()
     ventana.show()
-
-    # Prueba: cambiar el estado desde código también actualiza la interfaz
-    # ventana.boton.setChecked(True)
-
     sys.exit(app.exec())

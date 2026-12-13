@@ -17,13 +17,12 @@ class VentanaPrincipal(QMainWindow):
         etiqueta.setAlignment(Qt.AlignmentFlag.AlignCenter)
         self.setCentralWidget(etiqueta)
 
-        # Indicadores de la barra de estado (se crean una sola vez)
         self.indicador_sistema = QLabel("Sistema: -")
         self.indicador_usuario = QLabel(f"Usuario: {getpass.getuser()}")
         self.statusBar().addPermanentWidget(self.indicador_sistema)
         self.statusBar().addPermanentWidget(self.indicador_usuario)
 
-        # Acciones
+        
         self.mensaje = QAction("Mostrar mensaje", self)
         self.mensaje.triggered.connect(self.mostrar_mensaje)
 
@@ -33,7 +32,6 @@ class VentanaPrincipal(QMainWindow):
         self.sistema = QAction("Mostrar sistema", self)
         self.sistema.triggered.connect(self.mostrar_sistema)
 
-        # Ampliación: temporizador que alterna dos mensajes
         self.alternar = QAction("Alternar mensajes", self)
         self.alternar.triggered.connect(self.iniciar_alternancia)
         self.detener = QAction("Detener alternancia", self)
@@ -44,7 +42,6 @@ class VentanaPrincipal(QMainWindow):
         self.mensajes = ["Recuerda guardar los cambios", "Todo funciona correctamente"]
         self.indice = 0
 
-        # Las mismas acciones en el menú y en la barra de herramientas
         menu = self.menuBar().addMenu("&Información")
         barra = QToolBar("Información", self)
         self.addToolBar(barra)
@@ -59,7 +56,6 @@ class VentanaPrincipal(QMainWindow):
 
     @Slot()
     def mostrar_sistema(self):
-        # Se actualiza el indicador que ya existe, no se crea otro
         self.indicador_sistema.setText(f"Sistema: {platform.system()}")
 
     @Slot()

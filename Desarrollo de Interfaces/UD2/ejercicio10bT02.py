@@ -9,11 +9,10 @@ class VentanaPrincipal(QMainWindow):
         super().__init__()
         self.resize(300, 300)
 
-        # Control giratorio (rueda) de 0 a 100
         self.volumen = QDial()
         self.volumen.setRange(0, 100)
         self.volumen.setValue(50)
-        self.volumen.setNotchesVisible(True)   # muestra las marcas
+        self.volumen.setNotchesVisible(True)
         self.setCentralWidget(self.volumen)
 
         self.volumen.valueChanged.connect(self.cambiar_volumen)

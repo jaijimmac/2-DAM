@@ -12,12 +12,10 @@ class Login(QDialog):
         self.setWindowTitle("Acceso de prueba")
         formulario = QFormLayout(self)
 
-        # Campos del formulario
         self.usuario = QLineEdit()
         self.clave = QLineEdit()
         self.clave.setEchoMode(QLineEdit.EchoMode.Password)
 
-        # Botones Aceptar y Cancelar en español
         botones = QDialogButtonBox(
             QDialogButtonBox.StandardButton.Ok
             | QDialogButtonBox.StandardButton.Cancel
@@ -33,7 +31,6 @@ class Login(QDialog):
 
     @Slot()
     def validar(self):
-        # Credenciales escritas en el código solo con fines didácticos
         if self.usuario.text() == "admin" and self.clave.text() == "admin":
             self.accept()
         else:
@@ -55,7 +52,6 @@ class VentanaPrincipal(QMainWindow):
 
 if __name__ == "__main__":
     app = QApplication(sys.argv)
-    # Que no termine al cerrarse el diálogo de acceso
     app.setQuitOnLastWindowClosed(False)
 
     login = Login()

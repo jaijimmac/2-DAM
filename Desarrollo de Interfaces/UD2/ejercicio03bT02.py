@@ -4,11 +4,8 @@ from PySide6.QtWidgets import QApplication, QMainWindow, QLabel
 from PySide6.QtCore import Qt
 from PySide6.QtGui import QPixmap
 
-
-# Carpeta donde está este archivo .py (no depende de desde dónde se ejecute)
 CARPETA_BASE = Path(__file__).resolve().parent
 RUTA_IMAGEN = CARPETA_BASE / "recursos" / "logo.png"
-
 
 class VentanaImagen(QMainWindow):
 
@@ -23,14 +20,12 @@ class VentanaImagen(QMainWindow):
 
         imagen = QPixmap(str(RUTA_IMAGEN))
 
-        # Comprobamos que la imagen se ha cargado
         if imagen.isNull():
             print(f"No se ha podido cargar la imagen: {RUTA_IMAGEN}")
             etiqueta.setText("Imagen no encontrada")
         else:
             print(f"Imagen cargada correctamente: {RUTA_IMAGEN.name} "
                   f"({imagen.width()}x{imagen.height()})")
-            # Escalamos manteniendo las proporciones originales
             imagen = imagen.scaled(
                 500, 300,
                 Qt.AspectRatioMode.KeepAspectRatio,

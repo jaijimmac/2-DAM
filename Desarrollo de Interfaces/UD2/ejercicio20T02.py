@@ -16,7 +16,6 @@ class VentanaPrincipal(QMainWindow):
 
         self.editor = QTextEdit()
         self.editor.setAcceptRichText(False)
-        # Ampliación: marcar cambios pendientes
         self.editor.textChanged.connect(self.marcar_cambios)
 
         abrir = QPushButton("Abrir")
@@ -53,7 +52,7 @@ class VentanaPrincipal(QMainWindow):
     def abrir_archivo(self):
         ruta, _ = QFileDialog.getOpenFileName(
             self, "Abrir archivo", "", "Archivos de texto (*.txt)")
-        if not ruta:  # el usuario ha cancelado
+        if not ruta: 
             return
         try:
             self.archivo = Path(ruta)
@@ -79,8 +78,7 @@ class VentanaPrincipal(QMainWindow):
     @Slot()
     def cambiar_color(self):
         color = QColorDialog.getColor(parent=self, title="Color de fondo")
-        if color.isValid():  # no es válido si se cancela
-            # Texto negro o blanco según la luminosidad del fondo
+        if color.isValid():
             texto = "black" if color.lightness() > 128 else "white"
             self.editor.setStyleSheet(
                 f"background-color: {color.name()}; color: {texto};")

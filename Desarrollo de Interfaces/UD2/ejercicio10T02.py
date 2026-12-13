@@ -9,14 +9,15 @@ class VentanaPrincipal(QMainWindow):
         super().__init__()
         self.resize(400, 100)
 
-        # Deslizador horizontal de 0 a 100
         self.volumen = QSlider(Qt.Orientation.Horizontal)
         self.volumen.setRange(0, 100)
         self.volumen.setValue(50)
         self.setCentralWidget(self.volumen)
 
         self.volumen.valueChanged.connect(self.cambiar_volumen)
-        # Mostramos el valor inicial en el título desde el inicio
+
+
+        
         self.cambiar_volumen(self.volumen.value())
 
     @Slot(int)

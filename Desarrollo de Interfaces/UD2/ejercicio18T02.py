@@ -18,7 +18,6 @@ class DialogoModo(QDialog):
         self.info = QLabel("")
         self.info.setWordWrap(True)
 
-        # Botones con el texto en español
         botones = QDialogButtonBox(
             QDialogButtonBox.StandardButton.Ok
             | QDialogButtonBox.StandardButton.Cancel
@@ -38,7 +37,6 @@ class DialogoModo(QDialog):
 
     @Slot()
     def mostrar_ayuda(self):
-        # Ayuda no cierra el diálogo
         self.info.setText("Modo A: funcionamiento estándar.\n"
                           "Modo B: funcionamiento avanzado.")
 
@@ -57,14 +55,12 @@ class VentanaPrincipal(QMainWindow):
 
     @Slot()
     def abrir_dialogo(self):
-        # Guardamos la referencia y abrimos con open()
         self.dialogo = DialogoModo(self.modo, self)
         self.dialogo.accepted.connect(self.aplicar_modo)
         self.dialogo.open()
 
     @Slot()
     def aplicar_modo(self):
-        # Solo se ejecuta si se acepta: leemos la opción del combo
         self.modo = self.dialogo.combo.currentText()
         self.setWindowTitle(f"{self.modo} activado")
 

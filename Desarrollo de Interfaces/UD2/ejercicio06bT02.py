@@ -11,12 +11,11 @@ class VentanaPrincipal(QMainWindow):
         self.resize(400, 120)
 
         self.checkbox = QCheckBox("Activar notificaciones")
-        # Permite un tercer estado: parcialmente marcado
+
         self.checkbox.setTristate(True)
         self.checkbox.setCheckState(Qt.CheckState.Unchecked)
         self.setCentralWidget(self.checkbox)
 
-        # checkStateChanged envía un Qt.CheckState (Qt 6.7 o superior)
         self.checkbox.checkStateChanged.connect(self.cambiar_estado)
 
     @Slot(Qt.CheckState)

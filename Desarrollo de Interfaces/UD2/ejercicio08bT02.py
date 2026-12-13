@@ -9,11 +9,10 @@ class VentanaPrincipal(QMainWindow):
         super().__init__()
         self.resize(400, 100)
 
-        # Control numérico decimal para el precio de inscripción
         self.precio = QDoubleSpinBox()
         self.precio.setRange(0, 500)
         self.precio.setDecimals(2)
-        self.precio.setSingleStep(5)      # cada flecha suma o resta 5 €
+        self.precio.setSingleStep(5) 
         self.precio.setValue(50)
         self.precio.setSuffix(" €")
         self.setCentralWidget(self.precio)

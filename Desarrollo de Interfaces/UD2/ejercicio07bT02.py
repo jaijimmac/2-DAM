@@ -19,9 +19,7 @@ class VentanaPrincipal(QMainWindow):
         self.combo.addItem("C#", "CS")
         self.combo.addItem("PHP", "PHP")
 
-        # Desplegable editable: al pulsar Intro se añade lo escrito
         self.combo.setEditable(True)
-        # Las nuevas tecnologías se insertan en orden alfabético
         self.combo.setInsertPolicy(QComboBox.InsertPolicy.InsertAlphabetically)
 
         self.setCentralWidget(self.combo)
@@ -31,12 +29,8 @@ class VentanaPrincipal(QMainWindow):
 
     @Slot(int)
     def cambiar_tecnologia(self, indice):
-        # En un combo editable, currentText() devuelve lo escrito en la caja,
-        # así que leemos el texto y el dato del elemento que indica el índice
         tecnologia = self.combo.itemText(indice)
         identificador = self.combo.itemData(indice)
-
-        # Las opciones añadidas por el usuario no tienen identificador
         if identificador is None:
             identificador = "(nueva, sin identificador)"
 

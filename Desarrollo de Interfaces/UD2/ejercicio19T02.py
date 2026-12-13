@@ -28,13 +28,11 @@ class VentanaPrincipal(QMainWindow):
         mensaje.setText("¿Qué quieres hacer con la tarea?")
         mensaje.setIcon(QMessageBox.Icon.Question)
 
-        # Botones personalizados
         completar = mensaje.addButton("Completar", QMessageBox.ButtonRole.AcceptRole)
         posponer = mensaje.addButton("Posponer", QMessageBox.ButtonRole.ActionRole)
         mantener = mensaje.addButton("Mantener sin cambios",
                                      QMessageBox.ButtonRole.RejectRole)
 
-        # Escape o la X equivalen a «Mantener sin cambios»
         mensaje.setEscapeButton(mantener)
         mensaje.exec()
 

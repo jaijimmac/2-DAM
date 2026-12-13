@@ -17,7 +17,6 @@ class VentanaPrincipal(QMainWindow):
 
         estilo = self.style()
 
-        # Cuatro acciones con icono, atajo y ayuda contextual
         self.mensaje = QAction(
             estilo.standardIcon(QStyle.StandardPixmap.SP_MessageBoxInformation),
             "&Mostrar mensaje", self)
@@ -52,7 +51,6 @@ class VentanaPrincipal(QMainWindow):
 
         acciones = (self.mensaje, self.titulo, self.desactivar, self.reactivar)
 
-        # Las mismas instancias en el menú y en la barra
         menu = self.menuBar().addMenu("&Acciones")
         barra = QToolBar("Acciones", self)
         barra.setToolButtonStyle(Qt.ToolButtonStyle.ToolButtonTextUnderIcon)
@@ -73,7 +71,6 @@ class VentanaPrincipal(QMainWindow):
 
     @Slot()
     def desactivar_acciones(self):
-        # Al desactivar la acción se desactiva en el menú, la barra y el atajo
         self.mensaje.setEnabled(False)
         self.titulo.setEnabled(False)
 

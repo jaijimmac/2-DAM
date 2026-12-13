@@ -9,12 +9,9 @@ class VentanaPrincipal(QMainWindow):
         super().__init__()
         self.resize(400, 100)
 
-        # Selector de fecha con la fecha actual del sistema
         self.fecha = QDateEdit()
         self.fecha.setDate(QDate.currentDate())
-        # Calendario desplegable para elegir la fecha
         self.fecha.setCalendarPopup(True)
-        # Formato día/mes/año
         self.fecha.setDisplayFormat("dd/MM/yyyy")
         self.setCentralWidget(self.fecha)
 

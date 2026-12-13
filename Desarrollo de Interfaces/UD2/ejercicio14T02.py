@@ -15,7 +15,6 @@ class VentanaPrincipal(QMainWindow):
         etiqueta.setAlignment(Qt.AlignmentFlag.AlignCenter)
         self.setCentralWidget(etiqueta)
 
-        # Acciones con su atajo de teclado
         self.mostrar = QAction("&Mostrar mensaje", self)
         self.mostrar.setShortcut(QKeySequence("Ctrl+M"))
         self.mostrar.triggered.connect(self.mostrar_mensaje)
@@ -28,7 +27,6 @@ class VentanaPrincipal(QMainWindow):
         self.salir.setShortcut(QKeySequence("Ctrl+Q"))
         self.salir.triggered.connect(self.close)
 
-        # Menú Archivo con un separador antes de Salir
         menu_archivo = self.menuBar().addMenu("&Archivo")
         menu_archivo.addAction(self.mostrar)
         menu_archivo.addAction(self.cambiar)

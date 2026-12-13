@@ -10,16 +10,13 @@ class VentanaPrincipal(QMainWindow):
 
         self.setWindowTitle("Editor de notas — 0 caracteres")
 
-        # Editor de texto de varias líneas
         self.editor = QTextEdit()
         self.editor.setPlaceholderText("Escribe aquí tus notas")
 
-        # Solo texto plano: al pegar no se conserva el formato
         self.editor.setAcceptRichText(False)
 
         self.setCentralWidget(self.editor)
 
-        # textChanged no envía el texto, solo avisa del cambio
         self.editor.textChanged.connect(self.actualizar_titulo)
 
         self.resize(600, 400)
