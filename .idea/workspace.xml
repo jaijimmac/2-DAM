@@ -2,7 +2,10 @@
 <project version="4">
   <component name="ChangeListManager">
     <list default="true" id="e8706481-d139-4931-817b-6a620eba4eb5" name="Changes" comment="">
-      <change beforePath="$PROJECT_DIR$/Optativa/Node.js/UD2-BOLETIN5/tienda-juegos/routes/juegos.js" beforeDir="false" afterPath="$PROJECT_DIR$/Optativa/Node.js/UD2-BOLETIN5/tienda-juegos/routes/juegos.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Acceso a Datos/JDBC/BOLETIN1/application-20261210.log" beforeDir="false" afterPath="$PROJECT_DIR$/Acceso a Datos/JDBC/BOLETIN1/application-20261210.log" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Programación de Servicios y Procesos/MultiHilo/ejerciciosRepaso/target/classes/META-INF/maven/ejercicios/ejerciciosRepaso/pom.properties" beforeDir="false" afterPath="$PROJECT_DIR$/Programación de Servicios y Procesos/MultiHilo/ejerciciosRepaso/target/classes/META-INF/maven/ejercicios/ejerciciosRepaso/pom.properties" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Programación de Servicios y Procesos/MultiHilo/examenGym/target/classes/Apartado2/GestionaGimnasio.class" beforeDir="false" afterPath="$PROJECT_DIR$/Programación de Servicios y Procesos/MultiHilo/examenGym/target/classes/Apartado2/GestionaGimnasio.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Programación de Servicios y Procesos/MultiHilo/examenGym/target/classes/META-INF/maven/pruebas/examenGym/pom.properties" beforeDir="false" afterPath="$PROJECT_DIR$/Programación de Servicios y Procesos/MultiHilo/examenGym/target/classes/META-INF/maven/pruebas/examenGym/pom.properties" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -32,21 +35,25 @@
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent">{
-  &quot;keyToString&quot;: {
-    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
-    &quot;git-widget-placeholder&quot;: &quot;main&quot;,
-    &quot;ignore.virus.scanning.warn.message&quot;: &quot;true&quot;,
-    &quot;kotlin-language-version-configured&quot;: &quot;true&quot;,
-    &quot;last_opened_file_path&quot;: &quot;C:/Users/jaime/Desktop/2-DAM&quot;
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "codeWithMe.voiceChat.enabledByDefault": "false",
+    "git-widget-placeholder": "main",
+    "ignore.virus.scanning.warn.message": "true",
+    "kotlin-language-version-configured": "true",
+    "last_opened_file_path": "C:/Users/jaime/Desktop/2-DAM",
+    "python.packages.toolwindow.project.migrated.to.right.top.v2": "true"
   }
-}</component>
+}]]></component>
   <component name="SharedIndexes">
     <attachedChunks>
       <set>
-        <option value="bundled-jdk-9823dce3aa75-bf35d07a577b-intellij.indexing.shared.core-IU-252.25557.131" />
+        <option value="bundled-jdk-30f59d01ecdd-a203e0a19954-intellij.indexing.shared.core-IU-262.10968.63" />
+        <option value="bundled-js-predefined-d6986cc7102b-4abd2a77f808-JavaScript-IU-262.10968.63" />
       </set>
     </attachedChunks>
   </component>
@@ -59,5 +66,8 @@
       <updated>1795449189105</updated>
     </task>
     <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
   </component>
 </project>

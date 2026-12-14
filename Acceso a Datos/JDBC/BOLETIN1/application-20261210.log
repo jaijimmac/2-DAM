@@ -17,3 +17,7 @@
 2026-12-10 09:44:13.226 [main] INFO  Controller.Controller - Estudiante [id=4, nombre=Carlos Ruiz, edad=25, email=carlos.ruiz@mail.com, nota_media=4.75]
 2026-12-10 09:44:13.226 [main] INFO  Controller.Controller - Estudiante [id=5, nombre=Lucía Fernández, edad=21, email=lucia.fernandez@mail.com, nota_media=7.3]
 2026-12-10 09:44:13.226 [main] INFO  Controller.Controller - Estudiante [id=6, nombre=Javier Moreno, edad=30, email=javier.moreno@mail.com, nota_media=5.6]
+2026-12-10 09:55:54.483 [main] INFO  Controller.Controller - Estudiante [id=2, nombre=Luis Pérez, edad=22, email=luis.perez@mail.com, nota_media=6.25]
+2026-12-10 09:55:54.485 [main] INFO  Controller.Controller - Estudiante [id=4, nombre=Carlos Ruiz, edad=25, email=carlos.ruiz@mail.com, nota_media=4.75]
+2026-12-10 09:55:54.485 [main] INFO  Controller.Controller - Estudiante [id=5, nombre=Lucía Fernández, edad=21, email=lucia.fernandez@mail.com, nota_media=7.3]
+2026-12-10 09:55:54.486 [main] INFO  Controller.Controller - Estudiante [id=6, nombre=Javier Moreno, edad=30, email=javier.moreno@mail.com, nota_media=5.6]
