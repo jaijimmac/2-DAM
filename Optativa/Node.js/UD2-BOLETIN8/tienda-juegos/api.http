@@ -1,0 +1,110 @@
+@url = http://localhost:3000/api/juegos
+
+### Ejercicio 1
+
+GET {{url}}
+
+###
+
+GET {{url}}?plataforma=Switch
+
+###
+
+GET {{url}}?max=30
+
+###
+
+GET {{url}}?plataforma=PC&max=20
+
+###
+
+GET {{url}}?max=abc
+
+###
+
+GET {{url}}/PEGA_AQUI_UN_ID
+
+###
+
+GET {{url}}/6650a1f2c3b4d5e6f7a8b9ff
+
+###
+
+GET {{url}}/abc
+
+###
+
+GET {{url}}?plataforma=Xbox
+
+### Ejercicio 2
+
+# @name nuevo
+POST {{url}}
+Content-Type: application/json
+
+{
+  "titulo": "Celeste",
+  "plataforma": "PC",
+  "precio": 19.99
+}
+
+###
+
+POST {{url}}
+Content-Type: application/json
+
+{
+  "titulo": "Celeste",
+  "plataforma": "PC",
+  "precio": 19.99
+}
+
+###
+
+POST {{url}}
+Content-Type: application/json
+
+{
+  "titulo": "Tetris",
+  "plataforma": "PC",
+  "precio": -5
+}
+
+###
+
+PUT {{url}}/{{nuevo.response.body._id}}
+Content-Type: application/json
+
+{
+  "precio": 9.99
+}
+
+###
+
+PUT {{url}}/{{nuevo.response.body._id}}
+Content-Type: application/json
+
+{
+  "precio": -1
+}
+
+###
+
+PUT {{url}}/{{nuevo.response.body._id}}
+Content-Type: application/json
+
+{
+  "titulo": "Minecraft"
+}
+
+###
+
+DELETE {{url}}/{{nuevo.response.body._id}}
+
+###
+
+DELETE {{url}}/{{nuevo.response.body._id}}
+
+###
+
+GET {{url}}
