@@ -1,0 +1,517 @@
+============================================================
+          GUÍA DE FORMATEO CON PRINTF() EN JAVA
+============================================================
+
+1. SINTAXIS GENERAL
+------------------------------------------------------------
+
+System.out.printf(Locale.US, "FORMATO", valores);
+
+También podemos utilizar:
+
+System.out.printf("FORMATO", valores);
+
+La estructura de un especificador de formato es:
+
+%[argument_index$][flags][width][.precision]conversion
+
+PARTES:
+
+%               Indica el comienzo de un formato.
+argument_index  Posición del argumento que queremos imprimir.
+flags           Modificadores de presentación.
+width           Anchura mínima del espacio reservado.
+.precision      Precisión del valor.
+conversion      Tipo de dato que queremos imprimir.
+
+
+2. LOCALE (CONFIGURACIÓN REGIONAL)
+------------------------------------------------------------
+
+Permite establecer cómo se muestran los números decimales,
+separadores de miles y otros elementos regionales.
+
+Locale.US
+    Formato inglés/Estados Unidos.
+    Decimal: punto (.)
+    Miles: coma (,)
+    Ejemplo: 1,234.56
+
+Locale.UK
+    Formato inglés/Reino Unido.
+    Decimal: punto (.)
+    Miles: coma (,)
+
+Locale.FRANCE
+    Formato francés.
+    Decimal: coma (,)
+    Miles: espacio.
+
+Locale.GERMANY
+    Formato alemán.
+    Decimal: coma (,)
+    Miles: punto (.)
+
+Locale.ITALY
+    Formato italiano.
+    Decimal: coma (,)
+    Miles: punto (.)
+
+Locale.forLanguageTag("es-ES")
+    Formato español.
+    Decimal: coma (,)
+    Miles: punto (.)
+
+Locale.ROOT
+    Formato independiente de la configuración regional.
+
+IMPORTANTE:
+Para utilizar Locale debemos importar:
+
+import java.util.Locale;
+
+
+3. CONVERSIONES DE FORMATO
+------------------------------------------------------------
+
+A) TEXTO Y CARACTERES
+
+%s  -> Cadena de texto (String).
+%c  -> Carácter (char).
+%b  -> Booleano (boolean).
+%h  -> Código hash hexadecimal de un objeto.
+
+Ejemplos:
+
+System.out.printf("%s", "Hola");
+System.out.printf("%c", 'A');
+System.out.printf("%b", true);
+
+
+B) NÚMEROS ENTEROS
+
+%d  -> Número entero decimal.
+%o  -> Número entero en octal.
+%x  -> Número entero en hexadecimal.
+%X  -> Hexadecimal en mayúsculas.
+
+Ejemplos:
+
+System.out.printf("%d", 255);  // 255
+System.out.printf("%o", 255);  // 377
+System.out.printf("%x", 255);  // ff
+System.out.printf("%X", 255);  // FF
+
+
+C) NÚMEROS DECIMALES
+
+%f  -> Número decimal.
+%e  -> Notación científica.
+%E  -> Notación científica en mayúsculas.
+%g  -> Formato decimal o científico según convenga.
+%G  -> Igual que %g en mayúsculas.
+%a  -> Notación hexadecimal de coma flotante.
+%A  -> Igual que %a en mayúsculas.
+
+Ejemplos:
+
+System.out.printf("%f", 12.3456);
+Resultado: 12,345600 (dependiendo del Locale).
+
+System.out.printf("%.2f", 12.3456);
+Resultado: 12,35
+
+System.out.printf("%e", 1234.5);
+Resultado: 1.234500e+03
+
+
+D) FECHAS Y HORAS
+
+Se utiliza %t o %T seguido de otro carácter.
+
+%tH  -> Hora (00-23).
+%tI  -> Hora (01-12).
+%tk  -> Hora (0-23).
+%tl  -> Hora (1-12).
+%tM  -> Minutos (00-59).
+%tS  -> Segundos (00-59).
+%tL  -> Milisegundos.
+%tN  -> Nanosegundos.
+%tp  -> AM/PM.
+%tB  -> Nombre completo del mes.
+%tb  -> Nombre abreviado del mes.
+%tA  -> Nombre completo del día.
+%ta  -> Nombre abreviado del día.
+%tY  -> Año con cuatro cifras.
+%ty  -> Año con dos cifras.
+%tm  -> Mes (01-12).
+%td  -> Día del mes (01-31).
+%te  -> Día del mes sin cero inicial.
+%tj  -> Día del año (001-366).
+%tD  -> Fecha MM/DD/YY.
+%tF  -> Fecha YYYY-MM-DD.
+%tT  -> Hora HH:MM:SS.
+%tR  -> Hora HH:MM.
+%tc  -> Fecha y hora completas.
+
+Ejemplo:
+
+LocalDateTime fecha = LocalDateTime.now();
+
+System.out.printf("%tF %tT", fecha, fecha);
+
+IMPORTANTE:
+Para trabajar con fechas:
+
+import java.time.LocalDateTime;
+
+
+4. MODIFICADORES (FLAGS)
+------------------------------------------------------------
+
+Los modificadores cambian la forma de presentar el dato.
+
+-   -> Alineación a la izquierda.
+
+Ejemplo:
+System.out.printf("|%-10s|", "Java");
+
+Resultado:
+|Java      |
+
+
++   -> Muestra siempre el signo + o - en números.
+
+Ejemplo:
+System.out.printf("%+d", 25);
+
+Resultado:
++25
+
+
+(   -> Coloca los números negativos entre paréntesis.
+
+Ejemplo:
+System.out.printf("%(d", -25);
+
+Resultado:
+(25)
+
+
+0   -> Rellena con ceros por la izquierda.
+
+Ejemplo:
+System.out.printf("%05d", 25);
+
+Resultado:
+00025
+
+
+,   -> Separador de miles según Locale.
+
+Ejemplo:
+System.out.printf(Locale.US, "%,d", 1234567);
+
+Resultado:
+1,234,567
+
+
+#   -> Formato alternativo.
+
+En enteros octales: añade un 0 inicial.
+En hexadecimal: añade 0x o 0X.
+En decimales: garantiza un separador decimal.
+
+Ejemplo:
+System.out.printf("%#x", 255);
+
+Resultado:
+0xff
+
+
+<espacio> -> Añade un espacio delante de números positivos.
+
+Ejemplo:
+System.out.printf("% d", 25);
+
+Resultado:
+ 25
+
+
+5. ANCHURA (WIDTH)
+------------------------------------------------------------
+
+Indica el número mínimo de caracteres que ocupará el dato.
+
+%10s
+    Reserva 10 posiciones.
+    Alinea a la derecha por defecto.
+
+%-10s
+    Reserva 10 posiciones.
+    Alinea a la izquierda.
+
+%5d
+    Reserva 5 posiciones para un entero.
+
+%08d
+    Reserva 8 posiciones y rellena con ceros.
+
+Ejemplos:
+
+System.out.printf("|%10s|", "Java");
+Resultado:
+|      Java|
+
+System.out.printf("|%-10s|", "Java");
+Resultado:
+|Java      |
+
+System.out.printf("|%5d|", 25);
+Resultado:
+|   25|
+
+System.out.printf("|%08d|", 25);
+Resultado:
+|00000025|
+
+
+6. PRECISIÓN (PRECISION)
+------------------------------------------------------------
+
+Se indica mediante un punto seguido de un número.
+
+%.2f
+    Dos decimales.
+
+%.3f
+    Tres decimales.
+
+%.0f
+    Sin decimales (redondea).
+
+%.5s
+    Muestra como máximo cinco caracteres de una cadena.
+
+%.4g
+    Cuatro cifras significativas.
+
+Ejemplos:
+
+System.out.printf("%.2f", 12.3456);
+Resultado: 12.35
+
+System.out.printf("%.3f", 12.3456);
+Resultado: 12.346
+
+System.out.printf("%.5s", "PROGRAMACION");
+Resultado: PROGR
+
+
+7. COMBINACIÓN DE MODIFICADORES
+------------------------------------------------------------
+
+Podemos combinar anchura, alineación y precisión.
+
+%-15s
+    Texto de 15 posiciones alineado a la izquierda.
+
+%15s
+    Texto de 15 posiciones alineado a la derecha.
+
+%10.2f
+    Número decimal de 10 posiciones y 2 decimales.
+
+%-10.2f
+    Número decimal de 10 posiciones, alineado a la izquierda
+    y con 2 decimales.
+
+%010.2f
+    Número decimal de 10 posiciones, rellenado con ceros
+    y con 2 decimales.
+
+%+10.2f
+    Número decimal de 10 posiciones, con signo y 2 decimales.
+
+%,12.2f
+    Número decimal de 12 posiciones, con separador de miles
+    y 2 decimales.
+
+
+8. FORMATEO DE CABECERAS Y TABLAS
+------------------------------------------------------------
+
+Esta es una de las aplicaciones más útiles de printf().
+
+Ejemplo:
+
+System.out.printf("%-15s %5s %10s%n",
+                  "NOMBRE", "EDAD", "SALARIO");
+
+System.out.printf("%-15s %5d %10.2f%n",
+                  "Carlos", 25, 1500.50);
+
+System.out.printf("%-15s %5d %10.2f%n",
+                  "Ana", 30, 2300.75);
+
+RESULTADO:
+
+NOMBRE           EDAD    SALARIO
+Carlos             25    1500,50
+Ana                30    2300,75
+
+EXPLICACIÓN:
+
+%-15s
+    15 posiciones para texto.
+    Alineación a la izquierda.
+
+%5s
+    5 posiciones para texto.
+    Alineación a la derecha.
+
+%5d
+    5 posiciones para enteros.
+
+%10.2f
+    10 posiciones para decimales.
+    2 decimales.
+
+%n
+    Salto de línea independiente del sistema operativo.
+
+
+9. POSICIÓN DE LOS ARGUMENTOS
+------------------------------------------------------------
+
+Podemos indicar qué argumento queremos utilizar.
+
+%1$s
+    Primer argumento como texto.
+
+%2$d
+    Segundo argumento como entero.
+
+%3$.2f
+    Tercer argumento como decimal con dos decimales.
+
+Ejemplo:
+
+System.out.printf("%2$d - %1$s - %3$.2f",
+                  "Carlos", 25, 1500.5);
+
+Resultado:
+
+25 - Carlos - 1500.50
+
+Esto permite reutilizar argumentos o cambiar su orden.
+
+
+10. CARACTERES ESPECIALES
+------------------------------------------------------------
+
+%n
+    Salto de línea.
+
+%%
+    Imprime el símbolo %.
+
+Ejemplo:
+
+System.out.printf("Progreso: 75%%%n");
+
+Resultado:
+
+Progreso: 75%
+
+
+11. EJEMPLO COMPLETO DE UNA TABLA
+------------------------------------------------------------
+
+import java.util.Locale;
+
+public class Main {
+    public static void main(String[] args) {
+
+        System.out.printf(Locale.US,
+            "%-5s %-15s %5s %12s%n",
+            "ID", "NOMBRE", "EDAD", "SALARIO");
+
+        System.out.println("-----------------------------------------");
+
+        System.out.printf(Locale.US,
+            "%-5d %-15s %5d %,12.2f%n",
+            1, "Carlos", 25, 1500.50);
+
+        System.out.printf(Locale.US,
+            "%-5d %-15s %5d %,12.2f%n",
+            2, "Ana", 30, 2300.75);
+
+        System.out.printf(Locale.US,
+            "%-5d %-15s %5d %,12.2f%n",
+            3, "Pedro", 28, 3200.80);
+    }
+}
+
+
+12. RESUMEN RÁPIDO PARA CONSULTAR
+------------------------------------------------------------
+
+TEXTO:
+%s       Texto.
+%c       Carácter.
+%b       Booleano.
+
+ENTEROS:
+%d       Decimal.
+%o       Octal.
+%x       Hexadecimal minúscula.
+%X       Hexadecimal mayúscula.
+
+DECIMALES:
+%f       Decimal.
+%e       Científica.
+%g       Formato general.
+%a       Hexadecimal decimal.
+
+FECHAS:
+%tH      Hora 24 horas.
+%tM      Minutos.
+%tS      Segundos.
+%td      Día.
+%tm      Mes.
+%tY      Año.
+%tF      Fecha completa.
+%tT      Hora completa.
+
+ALINEACIÓN:
+%10s     Derecha.
+%-10s    Izquierda.
+
+DECIMALES:
+%.2f     Dos decimales.
+%.3f     Tres decimales.
+%10.2f   Diez posiciones y dos decimales.
+
+RELLENO:
+%05d     Cinco posiciones con ceros.
+%+d      Mostrar signo.
+%,d      Separador de miles.
+
+ESPECIALES:
+%n       Salto de línea.
+%%       Símbolo porcentaje.
+
+============================================================
+                    FIN DE LA GUÍA
+============================================================
+
+NOTAS IMPORTANTES:
+- La anchura es mínima, no máxima.
+- La precisión de %f indica el número de decimales.
+- La precisión de %s indica el máximo de caracteres.
+- Locale.US y Locale.UK utilizan punto decimal.
+- Locale.forLanguageTag("es-ES") utiliza formato español.
+- No todas las flags se pueden combinar entre sí.
+- Un formato incompatible con el tipo de dato puede
+  provocar una IllegalFormatConversionException.

@@ -87,7 +87,6 @@ public class AnalizadorTemperaturas{
 		
 	}
 
-	
 	public String removerTxt(String nombreArchivo) {
 		
         if (nombreArchivo != null && nombreArchivo.toLowerCase().endsWith(".txt")) {
